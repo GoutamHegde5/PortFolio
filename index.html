@@ -1,350 +1,3677 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-harmony="triadic" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Signal House Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goutam Hegde — Java Backend Developer &amp; CyberSecurity Enthusiast</title>
+
+    <!-- Google Fonts: Instrument Serif, Plus Jakarta Sans, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================================
+           1. STRONG SOLID COLOR HARMONY SYSTEM (3 HARMONIES x LIGHT/DARK)
+           No blurry blobs — crisp, bold, unmistakable solid backgrounds
+           with neo-editorial ink borders & playful offset shadows.
+           ========================================================= */
+        :root {
+            --font-serif: 'Instrument Serif', Georgia, serif;
+            --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+
+            --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+            --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        /* ---------- 1A. TRIADIC — LIGHT (DEFAULT: MINT-SAGE) ---------- */
+        [data-harmony="triadic"][data-theme="light"] {
+            --bg-canvas: #C8F2DF;       /* Strong Solid Mint-Sage */
+            --bg-surface: #FFFFFF;      /* Crisp Pure White Cards */
+            --bg-subtle: #B2E8CF;       /* Deeper Mint Strip */
+            --nav-bg: #C8F2DF;
+            --ink: #141716;             /* Crisp Dark Ink */
+            --text-primary: #141716;
+            --text-secondary: #2B4C41;
+
+            --c1: #0D7A5F;              /* Deep Emerald */
+            --c2: #E85D3F;              /* Coral-Orange */
+            --c3: #6D4AFF;              /* Royal Violet */
+            --c4: #0D7A5F;
+
+            --c1-soft: #E3F9EF;
+            --c2-soft: #FDEAE5;
+            --c3-soft: #EFEAFF;
+            --c4-soft: #E3F9EF;
+
+            --shadow-hard: 6px 6px 0px #141716;
+            --shadow-hard-sm: 4px 4px 0px #141716;
+            --shadow-hard-lg: 9px 9px 0px #141716;
+        }
+
+        /* ---------- 1B. TRIADIC — DARK (SOLID DEEP FOREST) ---------- */
+        [data-harmony="triadic"][data-theme="dark"] {
+            --bg-canvas: #0E1F1A;
+            --bg-surface: #162C25;
+            --bg-subtle: #11251F;
+            --nav-bg: #0E1F1A;
+            --ink: #34D399;
+            --text-primary: #F2FBF7;
+            --text-secondary: #A5C4B8;
+
+            --c1: #34D399;
+            --c2: #FF785A;
+            --c3: #9F85FF;
+            --c4: #34D399;
+
+            --c1-soft: #14362B;
+            --c2-soft: #3B2017;
+            --c3-soft: #261E47;
+            --c4-soft: #14362B;
+
+            --shadow-hard: 6px 6px 0px #34D399;
+            --shadow-hard-sm: 4px 4px 0px #34D399;
+            --shadow-hard-lg: 9px 9px 0px #34D399;
+        }
+
+        /* ---------- 2A. RECTANGULAR — LIGHT (WARM APRICOT-BUTTER) ---------- */
+        [data-harmony="rectangular"][data-theme="light"] {
+            --bg-canvas: #FDE2B8;       /* Strong Solid Warm Apricot-Butter */
+            --bg-surface: #FFFFFF;
+            --bg-subtle: #FAD49B;
+            --nav-bg: #FDE2B8;
+            --ink: #1A1512;             /* Deep Espresso-Ink */
+            --text-primary: #1A1512;
+            --text-secondary: #5C4030;
+
+            --c1: #D94E2A;              /* Terracotta */
+            --c2: #0E7C7B;              /* Deep Teal */
+            --c3: #D49A1A;              /* Mustard Gold */
+            --c4: #7A3E9D;              /* Plum */
+
+            --c1-soft: #FDECE5;
+            --c2-soft: #E2F5F5;
+            --c3-soft: #FEF4DC;
+            --c4-soft: #F4E9FA;
+
+            --shadow-hard: 6px 6px 0px #1A1512;
+            --shadow-hard-sm: 4px 4px 0px #1A1512;
+            --shadow-hard-lg: 9px 9px 0px #1A1512;
+        }
+
+        /* ---------- 2B. RECTANGULAR — DARK (SOLID DEEP ESPRESSO) ---------- */
+        [data-harmony="rectangular"][data-theme="dark"] {
+            --bg-canvas: #1C1410;
+            --bg-surface: #2A1E18;
+            --bg-subtle: #231914;
+            --nav-bg: #1C1410;
+            --ink: #F59E0B;
+            --text-primary: #FFF7ED;
+            --text-secondary: #D4BCA9;
+
+            --c1: #FB7142;
+            --c2: #2DD4BF;
+            --c3: #FBBF24;
+            --c4: #C084FC;
+
+            --c1-soft: #3D1F15;
+            --c2-soft: #133534;
+            --c3-soft: #3B2E10;
+            --c4-soft: #311B40;
+
+            --shadow-hard: 6px 6px 0px #F59E0B;
+            --shadow-hard-sm: 4px 4px 0px #F59E0B;
+            --shadow-hard-lg: 9px 9px 0px #F59E0B;
+        }
+
+        /* ---------- 3A. MONOLITHIC — LIGHT (FRESH PISTACHIO) ---------- */
+        [data-harmony="monolithic"][data-theme="light"] {
+            --bg-canvas: #D1F0D3;       /* Strong Solid Fresh Pistachio */
+            --bg-surface: #FFFFFF;
+            --bg-subtle: #BBE5BE;
+            --nav-bg: #D1F0D3;
+            --ink: #112218;             /* Deep Pine */
+            --text-primary: #112218;
+            --text-secondary: #285239;
+
+            --c1: #15613B;              /* Deep Jade */
+            --c2: #258A56;              /* Rich Emerald */
+            --c3: #4BB57D;              /* Fresh Mint */
+            --c4: #15613B;              /* Deep Jade */
+
+            --c1-soft: #E2F6E7;
+            --c2-soft: #E8F8ED;
+            --c3-soft: #DCF4E6;
+            --c4-soft: #E5F6EA;
+
+            --shadow-hard: 6px 6px 0px #112218;
+            --shadow-hard-sm: 4px 4px 0px #112218;
+            --shadow-hard-lg: 9px 9px 0px #112218;
+        }
+
+        /* ---------- 3B. MONOLITHIC — DARK (SOLID DEEP PINE) ---------- */
+        [data-harmony="monolithic"][data-theme="dark"] {
+            --bg-canvas: #0C1C13;
+            --bg-surface: #142B1E;
+            --bg-subtle: #102318;
+            --nav-bg: #0C1C13;
+            --ink: #4ADE80;
+            --text-primary: #ECFDF3;
+            --text-secondary: #98CBB0;
+
+            --c1: #4ADE80;
+            --c2: #22C55E;
+            --c3: #86EFAC;
+            --c4: #34D399;
+
+            --c1-soft: #133623;
+            --c2-soft: #163D28;
+            --c3-soft: #1A4730;
+            --c4-soft: #123322;
+
+            --shadow-hard: 6px 6px 0px #4ADE80;
+            --shadow-hard-sm: 4px 4px 0px #4ADE80;
+            --shadow-hard-lg: 9px 9px 0px #4ADE80;
+        }
+
+        /* =========================================================
+           2. RESET & BASE STYLES
+           ========================================================= */
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-canvas);
+            background-image: radial-gradient(color-mix(in srgb, var(--ink) 14%, transparent) 1.25px, transparent 1.25px);
+            background-size: 24px 24px;
+            color: var(--text-primary);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.4s var(--ease-smooth), color 0.4s var(--ease-smooth);
+        }
+
+        a { color: inherit; text-decoration: none; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+        ::selection {
+            background-color: var(--c1);
+            color: #FFFFFF;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        /* =========================================================
+           3. SCROLL PROGRESS BAR & FULLSCREEN FX CANVAS
+           ========================================================= */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 5px;
+            width: 0%;
+            z-index: 10002;
+            background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4));
+            background-size: 200% 100%;
+            animation: barShift 4s linear infinite;
+        }
+
+        @keyframes barShift {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+
+        #fxCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9998;
+        }
+
+        /* =========================================================
+           5. SOLID NEO-EDITORIAL NAVBAR
+           ========================================================= */
+        .navbar {
+            position: fixed;
+            top: 5px;
+            left: 0;
+            right: 0;
+            z-index: 700;
+            padding: 0.75rem 0;
+            background-color: var(--nav-bg);
+            border-bottom: 2px solid var(--ink);
+            transition: background-color 0.4s ease, border-color 0.4s ease;
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-weight: 800;
+            font-size: 1.02rem;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-mark {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+            background-color: var(--c1);
+            color: #FFFFFF;
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 1.35rem;
+            transition: transform 0.28s var(--ease-spring);
+        }
+
+        .brand:hover .brand-mark {
+            transform: rotate(-8deg) scale(1.08);
+        }
+
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        @media (min-width: 1020px) {
+            .nav-links { display: flex; }
+        }
+
+        .nav-link {
+            position: relative;
+            padding: 0.2rem 0;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0;
+            height: 3px;
+            border-radius: 99px;
+            background-color: var(--c2);
+            transition: width 0.28s var(--ease-spring);
+        }
+
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 100%;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        /* Harmony Switcher */
+        .harmony-switcher {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.2rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            gap: 0.15rem;
+        }
+
+        .harmony-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.32rem 0.65rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            transition: background-color 0.22s ease, color 0.22s ease, transform 0.22s var(--ease-spring);
+        }
+
+        .harmony-btn.active {
+            background-color: var(--ink);
+            color: var(--bg-surface);
+        }
+
+        .swatches {
+            display: inline-flex;
+            gap: 2px;
+        }
+
+        .swatches span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            display: block;
+        }
+
+        @media (max-width: 720px) {
+            .harmony-btn .h-text { display: none; }
+            .harmony-btn { padding: 0.36rem 0.46rem; }
+        }
+
+        /* Glider Toggle Pill */
+        .glider-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.42rem 0.78rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+            transition: transform 0.25s var(--ease-spring), background-color 0.22s ease;
+        }
+
+        .glider-toggle:hover {
+            transform: translateY(-2px);
+        }
+
+        .glider-toggle.active {
+            background-color: var(--c2-soft);
+        }
+
+        @media (pointer: coarse) {
+            .glider-toggle { display: none; }
+        }
+
+        .icon-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .icon-btn:hover {
+            transform: rotate(12deg) translateY(-2px);
+        }
+
+        .mobile-toggle { display: flex; }
+        @media (min-width: 1020px) { .mobile-toggle { display: none; } }
+
+        .mobile-drawer {
+            display: none;
+            margin-top: 0.75rem;
+            padding: 1.15rem;
+            border-radius: 1.25rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard);
+            flex-direction: column;
+            gap: 0.8rem;
+            font-weight: 700;
+        }
+
+        .mobile-drawer.open { display: flex; }
+
+        /* Mobile-Friendly Navbar Refinements */
+        @media (max-width: 520px) {
+            .brand span:last-child {
+                font-size: 0.92rem;
+            }
+            .brand-mark {
+                width: 34px;
+                height: 34px;
+                font-size: 1.15rem;
+            }
+            .nav-controls {
+                gap: 0.35rem;
+            }
+            .icon-btn {
+                width: 36px;
+                height: 36px;
+            }
+        }
+
+        /* =========================================================
+           6. PLAYFUL KINETIC HERO
+           ========================================================= */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 6.75rem 0 3.5rem;
+        }
+
+        @media (max-width: 640px) {
+            .hero {
+                min-height: auto;
+                padding: 5.8rem 0 2.5rem;
+            }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.75rem;
+            align-items: center;
+        }
+
+        @media (min-width: 960px) {
+            .hero-grid {
+                grid-template-columns: 1.12fr 0.88fr;
+                gap: 3.25rem;
+            }
+        }
+
+        /* Staggered spring entrance */
+        .hero-pop {
+            opacity: 0;
+            transform: translateY(26px) scale(0.96);
+            animation: heroSpringIn 0.75s var(--ease-spring) forwards;
+            animation-delay: var(--delay, 0ms);
+        }
+
+        @keyframes heroSpringIn {
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.5rem 1.05rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-sm);
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            font-weight: 600;
+            margin-bottom: 1.4rem;
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .status-badge:hover {
+            transform: translateY(-3px) rotate(-1deg);
+        }
+
+        .wave-hand {
+            display: inline-block;
+            transform-origin: 70% 70%;
+        }
+
+        .status-badge.waving .wave-hand {
+            animation: handWave 0.65s ease-in-out;
+        }
+
+        @keyframes handWave {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(22deg); }
+            50% { transform: rotate(-16deg); }
+            75% { transform: rotate(18deg); }
+        }
+
+        .pulse-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background-color: var(--c1);
+            position: relative;
+        }
+
+        .pulse-dot::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background-color: var(--c1);
+            animation: pulseRing 1.9s ease-out infinite;
+        }
+
+        @keyframes pulseRing {
+            0% { transform: scale(1); opacity: 0.85; }
+            100% { transform: scale(2.8); opacity: 0; }
+        }
+
+        .hero-title {
+            font-family: var(--font-sans);
+            font-weight: 800;
+            font-size: clamp(2.6rem, 5.4vw, 4.4rem);
+            line-height: 1.05;
+            letter-spacing: -0.035em;
+            margin-bottom: 1.25rem;
+        }
+
+        .accent-serif {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-weight: 400;
+            font-size: 1.15em;
+            background: linear-gradient(110deg, var(--c1) 0%, var(--c2) 50%, var(--c3) 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shimmerFlow 4.5s linear infinite;
+        }
+
+        @keyframes shimmerFlow {
+            to { background-position: 200% center; }
+        }
+
+        /* Live Typing Role Subtitle */
+        .role-typer-wrap {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.85rem;
+            border-radius: 10px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            font-family: var(--font-mono);
+            font-size: clamp(0.78rem, 2.5vw, 0.9rem);
+            font-weight: 600;
+            color: var(--c1);
+            margin-bottom: 1.15rem;
+            max-width: 100%;
+        }
+
+        .typer-cursor {
+            display: inline-block;
+            width: 8px;
+            height: 1.05em;
+            background-color: var(--c2);
+            animation: blinkCursor 0.8s steps(2, start) infinite;
+        }
+
+        @keyframes blinkCursor {
+            to { visibility: hidden; }
+        }
+
+        .hero-bio {
+            font-size: clamp(1rem, 1.35vw, 1.12rem);
+            color: var(--text-secondary);
+            max-width: 550px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-bio strong {
+            color: var(--text-primary);
+            font-weight: 700;
+        }
+
+        /* Interactive Floating Hobby/Role Pills */
+        .hobby-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 2rem;
+        }
+
+        .hobby-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.42rem 0.9rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
+            transition: transform 0.25s var(--ease-spring), background-color 0.22s ease;
+        }
+
+        .hobby-pill:hover {
+            transform: translateY(-4px) rotate(-2deg) scale(1.05);
+            background-color: var(--c2-soft);
+        }
+
+        .hobby-pill:nth-child(odd) {
+            animation: gentleFloat 4.2s ease-in-out infinite;
+        }
+
+        .hobby-pill:nth-child(even) {
+            animation: gentleFloat 4.8s ease-in-out infinite reverse;
+        }
+
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-3px); }
+        }
+
+        /* Animated Metrics Ribbon */
+        .metrics-section {
+            padding: 0 0 3.75rem;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        @media (min-width: 860px) {
+            .metrics-grid {
+                grid-template-columns: repeat(4, 1fr);
+                gap: 1.25rem;
+            }
+        }
+
+        .metric-card {
+            padding: 1.25rem 1.15rem;
+            border-radius: 1.35rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+            transition: transform 0.28s var(--ease-spring), box-shadow 0.25s ease;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-5px) rotate(-1deg);
+            box-shadow: var(--shadow-hard);
+        }
+
+        .metric-num {
+            font-family: var(--font-sans);
+            font-weight: 800;
+            font-size: clamp(1.75rem, 4vw, 2.35rem);
+            line-height: 1.05;
+            color: var(--m-accent, var(--c1));
+            letter-spacing: -0.03em;
+        }
+
+        .metric-label {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+        }
+
+        /* Interactive CLI Terminal Section */
+        .terminal-window {
+            margin-top: 2rem;
+            border-radius: 1.65rem;
+            background-color: #0D1613;
+            color: #EAF7F1;
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-lg);
+            overflow: hidden;
+        }
+
+        .terminal-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding: 0.85rem 1.25rem;
+            background-color: #14221D;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .terminal-title {
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #A5C4B8;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .term-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            padding: 0.9rem 1.25rem;
+            background-color: #101C18;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .term-chip {
+            padding: 0.42rem 0.8rem;
+            border-radius: 999px;
+            background-color: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: #E2F8EE;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
+            transition: transform 0.2s var(--ease-spring), background-color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .term-chip:hover, .term-chip:active {
+            background-color: var(--c1);
+            border-color: var(--c1);
+            color: #FFFFFF;
+            transform: translateY(-2px);
+        }
+
+        .terminal-body {
+            padding: 1.25rem;
+            min-height: 230px;
+            max-height: 330px;
+            overflow-y: auto;
+            font-family: var(--font-mono);
+            font-size: clamp(0.76rem, 2.2vw, 0.85rem);
+            line-height: 1.65;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .term-line {
+            word-break: break-word;
+            animation: termFadeIn 0.22s ease-out;
+        }
+
+        @keyframes termFadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .term-prompt {
+            color: #34D399;
+            font-weight: 700;
+        }
+
+        .term-accent {
+            color: #FBBF24;
+            font-weight: 600;
+        }
+
+        .term-input-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.25rem;
+            background-color: #111E1A;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .term-input {
+            flex: 1;
+            min-width: 0;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #FFFFFF;
+            font-family: var(--font-mono);
+            font-size: 0.85rem;
+        }
+
+        .term-run-btn {
+            padding: 0.42rem 0.9rem;
+            border-radius: 999px;
+            background-color: var(--c1);
+            color: #FFFFFF;
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            transition: transform 0.2s var(--ease-spring), background-color 0.2s ease;
+        }
+
+        .term-run-btn:hover {
+            background-color: var(--c2);
+            transform: scale(1.05);
+        }
+
+        /* Floating Mobile Bottom Quick-Nav Dock */
+        .mobile-dock {
+            position: fixed;
+            bottom: 0.9rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 800;
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.35rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard);
+            max-width: calc(100vw - 1.5rem);
+        }
+
+        @media (min-width: 1020px) {
+            .mobile-dock { display: none; }
+        }
+
+        .dock-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.48rem 0.82rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            transition: background-color 0.22s ease, color 0.22s ease, transform 0.2s var(--ease-spring);
+            white-space: nowrap;
+        }
+
+        .dock-link.active, .dock-link:active {
+            background-color: var(--ink);
+            color: var(--bg-surface);
+            transform: scale(1.04);
+        }
+
+        @media (max-width: 1019px) {
+            .footer {
+                padding-bottom: 5.5rem;
+            }
+            .toast {
+                bottom: 5.2rem;
+            }
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.95rem 1.85rem;
+            border-radius: 999px;
+            background-color: var(--c1);
+            color: #FFFFFF;
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-sm);
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease, background-color 0.22s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--c2);
+            box-shadow: var(--shadow-hard);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            padding: 0.95rem 1.75rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            color: var(--text-primary);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-sm);
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease, background-color 0.22s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--c1-soft);
+            box-shadow: var(--shadow-hard);
+        }
+
+        /* 3D Mouse-Tilting Code/Profile Showcase Card */
+        .showcase-stage {
+            perspective: 1000px;
+        }
+
+        .showcase-card {
+            border-radius: 1.75rem;
+            padding: 1.75rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-lg);
+            transform-style: preserve-3d;
+            transition: transform 0.18s ease-out, background-color 0.4s ease, border-color 0.4s ease;
+        }
+
+        .code-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 1rem;
+            margin-bottom: 1.15rem;
+            border-bottom: 2px solid var(--ink);
+        }
+
+        .traffic-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .traffic-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 1.5px solid var(--ink);
+        }
+
+        .code-block {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            line-height: 1.7;
+            padding: 1rem 1.1rem;
+            border-radius: 1rem;
+            background-color: var(--c1-soft);
+            border: 2px solid var(--ink);
+            margin-bottom: 1.15rem;
+            overflow-x: auto;
+        }
+
+        .tok-kw { color: var(--c3); font-weight: 600; }
+        .tok-str { color: var(--c1); font-weight: 600; }
+        .tok-num { color: var(--c2); font-weight: 600; }
+
+        .stat-row {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.85rem;
+        }
+
+        .stat-box {
+            padding: 0.9rem;
+            border-radius: 1rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .stat-box:hover {
+            transform: translateY(-3px);
+        }
+
+        .stat-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            color: var(--c2);
+            display: block;
+        }
+
+        .stat-val {
+            font-weight: 800;
+            font-size: 1rem;
+        }
+
+        /* =========================================================
+           7. DUAL-ROW OPPOSING TECH MARQUEE
+           ========================================================= */
+        .marquee-section {
+            padding: 2rem 0;
+            background-color: var(--bg-subtle);
+            border-top: 2px solid var(--ink);
+            border-bottom: 2px solid var(--ink);
+            overflow: hidden;
+            transition: background-color 0.4s ease;
+        }
+
+        .marquee-row {
+            display: flex;
+            overflow: hidden;
+        }
+
+        .marquee-row + .marquee-row {
+            margin-top: 0.9rem;
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 0.85rem;
+            width: max-content;
+            padding-right: 0.85rem;
+        }
+
+        .marquee-left { animation: scrollLeft 26s linear infinite; }
+        .marquee-right { animation: scrollRight 28s linear infinite; }
+        .marquee-row:hover .marquee-track { animation-play-state: paused; }
+
+        @keyframes scrollLeft {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        @keyframes scrollRight {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+
+        .tech-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1.1rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: transform 0.25s var(--ease-spring), background-color 0.22s ease;
+        }
+
+        .tech-pill:hover {
+            transform: translateY(-4px) scale(1.06);
+            background-color: var(--c2-soft);
+        }
+
+        .t-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            border: 1.5px solid var(--ink);
+        }
+
+        /* =========================================================
+           8. SECTIONS & SCROLL REVEALS
+           ========================================================= */
+        .section {
+            padding: 5.25rem 0;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.74rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: var(--font-sans);
+            font-weight: 800;
+            font-size: clamp(2.1rem, 4.3vw, 3.3rem);
+            line-height: 1.08;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.85rem;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px) scale(0.97);
+            transition: opacity 0.65s var(--ease-smooth), transform 0.7s var(--ease-spring);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* =========================================================
+           9. BENTO PROJECT GRID (CRISP WHITE CARDS + COLOR ACCENTS)
+           ========================================================= */
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.65rem;
+            margin-top: 2.5rem;
+        }
+
+        @media (min-width: 860px) {
+            .bento-grid { grid-template-columns: repeat(12, 1fr); }
+            .span-7 { grid-column: span 7; }
+            .span-5 { grid-column: span 5; }
+        }
+
+        .project-card {
+            position: relative;
+            border-radius: 1.65rem;
+            padding: 1.9rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            transform-style: preserve-3d;
+            transition: transform 0.2s ease-out, box-shadow 0.25s ease, background-color 0.3s ease;
+        }
+
+        .project-card:hover {
+            box-shadow: var(--shadow-hard-lg);
+        }
+
+        .pc-1 { --p-accent: var(--c1); --p-soft: var(--c1-soft); }
+        .pc-2 { --p-accent: var(--c2); --p-soft: var(--c2-soft); }
+        .pc-3 { --p-accent: var(--c3); --p-soft: var(--c3-soft); }
+        .pc-4 { --p-accent: var(--c4); --p-soft: var(--c4-soft); }
+
+        .card-accent-bar {
+            height: 8px;
+            width: 68px;
+            border-radius: 99px;
+            background-color: var(--p-accent);
+            border: 1.5px solid var(--ink);
+            margin-bottom: 1.15rem;
+        }
+
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .card-badge {
+            padding: 0.32rem 0.8rem;
+            border-radius: 999px;
+            background-color: var(--p-soft);
+            border: 1.5px solid var(--ink);
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+        }
+
+        .card-num {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: var(--p-accent);
+        }
+
+        .card-title {
+            font-weight: 800;
+            font-size: clamp(1.45rem, 2.4vw, 1.85rem);
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.65rem;
+        }
+
+        .card-desc {
+            font-size: 0.94rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .card-footer {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding-top: 1.05rem;
+            border-top: 2px dashed var(--ink);
+        }
+
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .tag-chip {
+            padding: 0.25rem 0.62rem;
+            border-radius: 8px;
+            background-color: var(--p-soft, var(--c1-soft));
+            border: 1.5px solid var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 600;
+        }
+
+        .card-cta {
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--p-accent);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .project-card:hover .card-cta {
+            transform: translateX(4px);
+        }
+
+        /* =========================================================
+           10. BEYOND THE CODE — 4-CARD INTERACTIVE BENTO
+           ========================================================= */
+        .beyond-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.4rem;
+            margin-top: 2.5rem;
+        }
+
+        @media (min-width: 720px) {
+            .beyond-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1080px) {
+            .beyond-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+        .beyond-card {
+            position: relative;
+            padding: 1.65rem;
+            border-radius: 1.5rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard);
+            overflow: hidden;
+            transition: transform 0.3s var(--ease-spring), box-shadow 0.25s ease;
+        }
+
+        .beyond-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hard-lg);
+        }
+
+        .bc-1 { --b-accent: var(--c1); --b-soft: var(--c1-soft); }
+        .bc-2 { --b-accent: var(--c2); --b-soft: var(--c2-soft); }
+        .bc-3 { --b-accent: var(--c3); --b-soft: var(--c3-soft); }
+        .bc-4 { --b-accent: var(--c4); --b-soft: var(--c4-soft); }
+
+        .beyond-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 1rem;
+            background-color: var(--b-soft);
+            border: 2px solid var(--ink);
+            color: var(--b-accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.15rem;
+            position: relative;
+            transition: transform 0.3s var(--ease-spring);
+        }
+
+        .beyond-card:hover .beyond-icon {
+            transform: scale(1.1) rotate(-6deg);
+        }
+
+        /* Camera Shutter Flash */
+        .shutter-flash {
+            position: absolute;
+            inset: 0;
+            background-color: #FFFFFF;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 10;
+        }
+
+        .beyond-card.flashing .shutter-flash {
+            animation: cameraFlash 0.45s ease-out;
+        }
+
+        @keyframes cameraFlash {
+            0% { opacity: 0.95; }
+            100% { opacity: 0; }
+        }
+
+        /* Tabla Ripple Wave */
+        .tabla-ripple {
+            position: absolute;
+            inset: 0;
+            border-radius: 1rem;
+            border: 3px solid var(--b-accent);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .beyond-card.beating .tabla-ripple {
+            animation: tablaPulse 0.65s ease-out;
+        }
+
+        @keyframes tablaPulse {
+            0% { transform: scale(1); opacity: 0.95; }
+            100% { transform: scale(1.9); opacity: 0; }
+        }
+
+        /* Calisthenics Bouncy Counter */
+        .streak-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin-top: 0.85rem;
+            padding: 0.3rem 0.7rem;
+            border-radius: 999px;
+            background-color: var(--b-soft);
+            border: 1.5px solid var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .beyond-card.pumping .streak-badge {
+            animation: badgePop 0.35s var(--ease-spring);
+        }
+
+        @keyframes badgePop {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.22); }
+            100% { transform: scale(1); }
+        }
+
+        .beyond-kicker {
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--b-accent);
+        }
+
+        .beyond-title {
+            font-weight: 800;
+            font-size: 1.2rem;
+            margin: 0.3rem 0 0.55rem;
+        }
+
+        .beyond-desc {
+            font-size: 0.89rem;
+            color: var(--text-secondary);
+        }
+
+        /* =========================================================
+           11. CONTACT SECTION & FOOTER
+           ========================================================= */
+        .contact-wrap {
+            border-radius: 2rem;
+            padding: clamp(1.85rem, 4vw, 3.25rem);
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-lg);
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.25rem;
+        }
+
+        @media (min-width: 900px) {
+            .contact-wrap {
+                grid-template-columns: 1fr 1.05fr;
+                align-items: center;
+            }
+        }
+
+        .email-pill {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.45rem 0.5rem 0.45rem 1.1rem;
+            border-radius: 999px;
+            background-color: var(--c1-soft);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            margin: 1.4rem 0;
+        }
+
+        .copy-btn {
+            padding: 0.48rem 1.05rem;
+            border-radius: 999px;
+            background-color: var(--c1);
+            color: #FFFFFF;
+            border: 1.5px solid var(--ink);
+            font-family: var(--font-mono);
+            font-size: 0.75rem;
+            font-weight: 600;
+            transition: transform 0.22s var(--ease-spring), background-color 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            transform: scale(1.05);
+            background-color: var(--c2);
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .social-links a {
+            padding: 0.45rem 0.95rem;
+            border-radius: 999px;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: 3px 3px 0px var(--ink);
+            transition: transform 0.22s var(--ease-spring), background-color 0.2s ease;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-3px);
+            background-color: var(--c2-soft);
+        }
+
+        .contact-form {
+            background-color: var(--c2-soft);
+            padding: 1.65rem;
+            border-radius: 1.5rem;
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .form-label {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 0.3rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border-radius: 0.85rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 0.95rem;
+            outline: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .form-input:focus {
+            box-shadow: 3px 3px 0px var(--ink);
+            transform: translate(-1px, -1px);
+        }
+
+        .footer {
+            padding: 2.5rem 0 3rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+
+        /* =========================================================
+           12. CASE STUDY MODAL & TOAST
+           ========================================================= */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 9500;
+            background-color: rgba(12, 22, 18, 0.65);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+        }
+
+        .modal-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-box {
+            position: relative;
+            width: 100%;
+            max-width: 620px;
+            max-height: 90vh;
+            overflow-y: auto;
+            border-radius: 1.75rem;
+            padding: 2.1rem;
+            background-color: var(--bg-surface);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-lg);
+            transform: translateY(20px) scale(0.95);
+            transition: transform 0.32s var(--ease-spring);
+        }
+
+        .modal-overlay.open .modal-box {
+            transform: translateY(0) scale(1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1.2rem;
+            right: 1.2rem;
+            width: 38px;
+            height: 38px;
+            border-radius: 999px;
+            background-color: var(--c2-soft);
+            border: 2px solid var(--ink);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.25s var(--ease-spring);
+        }
+
+        .modal-close:hover {
+            transform: rotate(90deg);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 1.75rem;
+            left: 50%;
+            transform: translate(-50%, 120px);
+            z-index: 10003;
+            padding: 0.78rem 1.4rem;
+            border-radius: 999px;
+            background-color: var(--ink);
+            color: var(--bg-surface);
+            border: 2px solid var(--bg-surface);
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            font-weight: 600;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+            transition: transform 0.38s var(--ease-spring);
+            pointer-events: none;
+        }
+
+        .toast.show {
+            transform: translate(-50%, 0);
+        }
+
+        /* =========================================================
+           13. VIEW TRANSITION CIRCULAR RIPPLE & 3D PARTICLE SCULPTURE
+           ========================================================= */
+        ::view-transition-old(root),
+        ::view-transition-new(root) {
+            animation: none;
+            mix-blend-mode: normal;
+        }
+        ::view-transition-old(root) {
+            z-index: 1;
+        }
+        ::view-transition-new(root) {
+            z-index: 9999;
+        }
+
+        .arch-card {
+            position: relative;
+            width: 100%;
+            height: 380px;
+            border-radius: 1.75rem;
+            background: radial-gradient(circle at 50% 40%, #14221d 0%, #080d0b 100%);
+            border: 2px solid var(--ink);
+            box-shadow: var(--shadow-hard-lg);
+            overflow: hidden;
+            user-select: none;
+            touch-action: pan-y;
+            cursor: grab;
+        }
+
+        .arch-card:active {
+            cursor: grabbing;
+        }
+
+        @media (min-width: 640px) {
+            .arch-card {
+                height: 450px;
+            }
+        }
+
+        @media (min-width: 960px) {
+            .arch-card {
+                height: 510px;
+                touch-action: none;
+            }
+        }
+
+        #archCanvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .arch-hud-top {
+            position: absolute;
+            top: 0.95rem;
+            left: 0.95rem;
+            right: 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .arch-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.34rem 0.72rem;
+            border-radius: 999px;
+            background: rgba(10, 16, 14, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #F4FAF7;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .arch-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--c1);
+            box-shadow: 0 0 8px var(--c1);
+            animation: archPulse 1.6s ease-in-out infinite;
+        }
+
+        @keyframes archPulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.45; transform: scale(0.8); }
+        }
+
+        .arch-hud-bottom {
+            position: absolute;
+            bottom: 0.95rem;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.3rem;
+            border-radius: 999px;
+            background: rgba(10, 16, 14, 0.84);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            z-index: 5;
+            max-width: calc(100% - 1.2rem);
+            overflow-x: auto;
+        }
+
+        .sim-pill {
+            padding: 0.36rem 0.74rem;
+            border-radius: 999px;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.74);
+            transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s var(--ease-spring);
+            white-space: nowrap;
+        }
+
+        .sim-pill:hover {
+            color: #FFFFFF;
+            transform: translateY(-1px);
+        }
+
+        .sim-pill.active {
+            background-color: var(--c1);
+            color: #FFFFFF;
+            box-shadow: 0 0 14px rgba(255, 255, 255, 0.2);
+        }
+    </style>
 </head>
 <body>
-  <div class="liquid-atmosphere" aria-hidden="true">
-    <span class="liquid-orb orb-1"></span>
-    <span class="liquid-orb orb-2"></span>
-    <span class="liquid-orb orb-3"></span>
-    <span class="liquid-bubble bubble-1"></span>
-    <span class="liquid-bubble bubble-2"></span>
-    <span class="liquid-bubble bubble-3"></span>
-    <span class="liquid-bubble bubble-4"></span>
-    <span class="liquid-bubble bubble-5"></span>
-  </div>
 
-  <div class="page-shell">
-    <aside class="side-rail" id="side-rail">
-      <div class="rail-top">
-        <p class="rail-label">Goutam Hegde</p>
-        <img class="rail-photo" src="assets/goutam-prakash-hegde.jpg" alt="Portrait of Goutam Prakash Hegde">
-      </div>
-      <nav class="rail-nav" aria-label="Section links">
-        <a href="#intro">Arrival</a>
-        <a href="#identity">Identity</a>
-        <a href="#skills">Skills</a>
-        <a href="#leetcode">LeetCode</a>
-        <a href="#work">Projects</a>
-        <a href="#process">Journey</a>
-        <a href="#contact">Connect</a>
-      </nav>
-      <div class="rail-links">
-        <a href="https://www.linkedin.com/in/goutam-hegde-209283289/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://github.com/GoutamHegde5" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#">Codeforces</a>
-        <a href="mailto:goutamkambigar@gmail.com">Email</a>
-      </div>
-    </aside>
+    <!-- Multi-Color Scroll Progress Bar -->
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
 
-    <main class="content-shell">
-      <section class="intro-panel" id="intro">
-        <div class="intro-stage panel-layer">
-          <p class="eyebrow">Java Developer Portfolio</p>
-          <div class="identity-strip">
-            <img class="identity-photo" src="assets/goutam-prakash-hegde.jpg" alt="Portrait of Goutam Prakash Hegde">
-            <div class="identity-copy">
-              <p class="identity-name">Goutam Prakash Hegde</p>
-              <p class="identity-role">MCA student focused on backend development, problem solving, and building practical web applications.</p>
-            </div>
-          </div>
-          <div class="headline-stack">
-            <span class="headline-chip">Java • Spring Boot • SQL</span>
-            <h2>Building reliable web products with clean backend logic and a strong learning mindset.</h2>
-          </div>
-          <p class="intro-copy">
-            I am a quick learner with strong communication and problem-solving skills, looking to grow in an entry-level software role where I can contribute to meaningful work, strengthen my backend development skills, and keep building impactful products with collaborative teams.
-          </p>
-          <div class="intro-notes">
-            <span>Java</span>
-            <span>Spring Boot</span>
-            <span>REST APIs</span>
-            <span>SQL</span>
-            <span>Problem Solving</span>
-          </div>
-        </div>
-        <div class="intro-art panel-layer" aria-hidden="true">
-          <div class="art-card art-card-tall">
-            <span class="art-index">01</span>
-            <p>Consistently practicing problem solving, backend design, and real-world project building.</p>
-          </div>
-          <div class="art-card art-card-wide">
-            <span class="art-index">02</span>
-            <p>Backend-focused projects built with Java, Spring Boot, Spring Security, and relational databases.</p>
-          </div>
-          <div class="art-banner">Learn • Build • Improve</div>
-          <div class="art-grid">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-        </div>
-      </section>
+    <!-- Full-Screen High-DPI Canvas for 3D Origami Paper Plane, Flight Trail, Sparkles & Confetti -->
+    <canvas id="fxCanvas" aria-hidden="true"></canvas>
 
-      <section class="content-panel section-panel identity-panel scroll-panel" id="identity">
-        <div class="panel-head">
-          <p class="eyebrow">Identity</p>
-          <h3>A backend-oriented developer growing through projects, academics, and disciplined practice.</h3>
-        </div>
-        <div class="split-layout">
-          <p class="body-copy lead-copy">
-            I have completed my Bachelor of Computer Application at JSS CACS, Mysore with a CGPA of 7.92, and I am currently pursuing my Master of Computer Application at N.M.A.M Institute of Technology, Nitte with a CGPA of 8.02. My focus is on writing solid backend logic, understanding core OOP concepts, and improving through hands-on project work.
-          </p>
-          <div class="quote-block">
-            <p>"Build practical systems, solve problems consistently, and keep learning fast."</p>
-          </div>
-        </div>
-        <div class="identity-grid">
-          <article class="info-card accent-card">
-            <span class="card-kicker">Core Skills</span>
-            <h4>Java And OOP</h4>
-            <p>Comfortable with Java and strong in Object-Oriented Programming concepts including encapsulation, inheritance, polymorphism, and abstraction.</p>
-          </article>
-          <article class="info-card">
-            <span class="card-kicker">Backend Stack</span>
-            <h4>APIs And Databases</h4>
-            <p>Hands-on experience with REST APIs, Spring Boot, Spring Data JPA, SQL, MongoDB, authentication flows, and backend-driven application logic.</p>
-          </article>
-          <article class="info-card">
-            <span class="card-kicker">Tools</span>
-            <h4>Workflow And Practice</h4>
-            <p>Worked with GitHub, Postman, VS Code, Maven, Wireshark, Burp Suite, and Nmap, while also building basic awareness in vulnerability assessment and penetration testing.</p>
-          </article>
-        </div>
-      </section>
+    <!-- =========================================================
+         TOP NAVBAR
+         ========================================================= -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#hero" class="brand">
+                    <span class="brand-mark">GH</span>
+                    <span>Goutam Hegde</span>
+                </a>
 
-      <section class="content-panel section-panel skills-panel scroll-panel" id="skills">
-        <div class="panel-head">
-          <p class="eyebrow">Skills And Tools</p>
-          <h3>A quick view of the technologies, platforms, and practices I work with regularly.</h3>
-        </div>
-        <div class="skills-cloud">
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Languages</span>
-            <div class="skill-tags">
-              <span>Java</span>
-              <span>C</span>
-              <span>Python</span>
-            </div>
-          </article>
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Backend</span>
-            <div class="skill-tags">
-              <span>Spring Boot</span>
-              <span>REST APIs</span>
-              <span>Spring Data JPA</span>
-              <span>Spring Security</span>
-              <span>JWT</span>
-            </div>
-          </article>
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Database</span>
-            <div class="skill-tags">
-              <span>SQL</span>
-              <span>MySQL</span>
-              <span>MongoDB</span>
-              <span>RDBMS</span>
-            </div> 
-          </article>
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Frontend</span>
-            <div class="skill-tags">
-              <span>HTML5</span>
-              <span>CSS3</span>
-            </div>
-          </article>
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Tools</span>
-            <div class="skill-tags">
-              <span>GitHub</span>
-              <span>VS Code</span>
-              <span>Postman</span>
-              <span>Maven</span>
-            </div>
-          </article>
-          <article class="skill-group floating-card">
-            <span class="card-kicker">Practice</span>
-            <div class="skill-tags">
-              <span>OOP</span>
-              <span>DSA</span>
-              <span>LeetCode</span>
-              <span>Codeforces</span>
-              <span>Wireshark</span>
-              <span>Burp Suite</span>
-              <span>Nmap</span>
-            </div>
-          </article>
-        </div>
-      </section>
+                <nav class="nav-links" aria-label="Primary Navigation">
+                    <a href="#work" class="nav-link" data-section="work">Work</a>
+                    <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+                    <a href="#terminal" class="nav-link" data-section="terminal">CLI</a>
+                    <a href="#beyond" class="nav-link" data-section="beyond">Beyond</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+                </nav>
 
-      <section class="content-panel section-panel leetcode-panel scroll-panel" id="leetcode" data-leetcode-user="Goutam__Hegde">
-        <div class="panel-head">
-          <p class="eyebrow">LeetCode</p>
-          <h3>A visible snapshot of consistent problem-solving practice.</h3>
-        </div>
-        <div class="leetcode-layout">
-          <div class="leetcode-copy">
-            <span class="card-kicker">Coding Activity</span>
-            <h4>LeetCode Practice Grid</h4>
-            <p>Contribution-style activity squares to show ongoing DSA practice, consistency, and interview preparation.</p>
-            <a class="leetcode-link" href="https://leetcode.com/u/Goutam__Hegde/" target="_blank" rel="noopener noreferrer">Open LeetCode Profile</a>
-          </div>
-          <div class="leetcode-card" aria-label="LeetCode activity grid">
-            <div class="leetcode-card-head">
-              <strong>Recent Activity</strong>
-              <span id="leetcode-status">Loading live LeetCode activity...</span>
-            </div>
-            <div class="leetcode-heatmap" id="leetcode-heatmap" aria-hidden="true"></div>
-            <div class="leetcode-legend" aria-hidden="true">
-              <span>Less</span>
-              <i data-level="0"></i>
-              <i data-level="1"></i>
-              <i data-level="2"></i>
-              <i data-level="3"></i>
-              <i data-level="4"></i>
-              <span>More</span>
-            </div>
-          </div>
-        </div>
-      </section>
+                <div class="nav-controls">
+                    <!-- 3-Harmony Switcher -->
+                    <div class="harmony-switcher" role="group" aria-label="Color Harmony Switcher">
+                        <button type="button" class="harmony-btn active" data-set-harmony="triadic" title="Triadic Mint-Sage">
+                            <span class="swatches" aria-hidden="true">
+                                <span style="background:#0D7A5F"></span>
+                                <span style="background:#E85D3F"></span>
+                                <span style="background:#6D4AFF"></span>
+                            </span>
+                            <span class="h-text">Triadic</span>
+                        </button>
+                        <button type="button" class="harmony-btn" data-set-harmony="rectangular" title="Rectangular Warm Apricot">
+                            <span class="swatches" aria-hidden="true">
+                                <span style="background:#D94E2A"></span>
+                                <span style="background:#0E7C7B"></span>
+                                <span style="background:#D49A1A"></span>
+                                <span style="background:#7A3E9D"></span>
+                            </span>
+                            <span class="h-text">Rectangular</span>
+                        </button>
+                        <button type="button" class="harmony-btn" data-set-harmony="monolithic" title="Monolithic Fresh Pistachio">
+                            <span class="swatches" aria-hidden="true">
+                                <span style="background:#15613B"></span>
+                                <span style="background:#258A56"></span>
+                                <span style="background:#4BB57D"></span>
+                            </span>
+                            <span class="h-text">Monolithic</span>
+                        </button>
+                    </div>
 
-      <section class="content-panel section-panel work-panel scroll-panel" id="work">
-        <div class="panel-head">
-          <p class="eyebrow">Projects</p>
-          <h3>Projects that show my interest in real-world backend systems and full-stack problem solving.</h3>
-        </div>
-        <div class="project-wall">
-          <article class="project-tile featured">
-            <span class="card-kicker">E-Commerce Platform</span>
-            <h4>Foodsy</h4>
-            <p>Built a full-stack food ordering platform with real-time menu browsing, dynamic cart management, secure checkout workflows, automated inventory tracking, and user authentication using Java, Spring Boot, MySQL, and Spring Data JPA.</p>
-            <div class="project-meta">
-              <span>Java</span>
-              <span>Spring Boot</span>
-              <span>MySQL</span>
-              <span>Spring Data JPA</span>
-            </div>
-            <div class="project-code">
-              <p><strong>Code Focus:</strong> authentication, cart workflow, order flow, and inventory tracking.</p>
-            </div>
-            <div class="project-gallery">
-              <figure class="project-shot project-shot-wide">
-                <img src="assets/projects/foodsy-login.png" alt="Foodsy login screen for admin and users">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/foodsy-menu.png" alt="Foodsy menu page showing product cards">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/foodsy-contact.png" alt="Foodsy contact section page">
-              </figure>
-            </div>
-          </article>
-          <article class="project-tile mushroom-project">
-            <span class="card-kicker">Storefront Portal</span>
-            <h4>MushroomBuy</h4>
-            <p>Built a premium mushroom storefront with product browsing, wishlist and restock alerts, cart checkout, Razorpay-style payment flow, admin access, and seller controls for adding inventory and updating contact details.</p>
-            <div class="project-meta">
-              <span>Spring Boot</span>
-              <span>MySQL</span>
-              <span>Authentication</span>
-              <span>Payments</span>
-            </div>
-            <div class="project-code">
-              <p><strong>Code Focus:</strong> customer cart flow, admin product management, checkout handling, wishlist alerts, and inventory updates.</p>
-            </div>
-            <div class="project-gallery mushroom-gallery">
-              <figure class="project-shot project-shot-wide">
-                <img src="assets/projects/mushroombuy-storefront.png" alt="MushroomBuy storefront showing products and cart drawer">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/mushroombuy-login.png" alt="MushroomBuy portal login and registration screen">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/mushroombuy-admin-products.png" alt="MushroomBuy admin screen for adding mushroom products">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/mushroombuy-checkout-payment.png" alt="MushroomBuy payment options checkout screen">
-              </figure>
-              <figure class="project-shot">
-                <img src="assets/projects/mushroombuy-wishlist-delivery.png" alt="MushroomBuy wishlist and saved delivery details screen">
-              </figure>
-            </div>
-          </article>
-        </div>
-      </section>
+                    <!-- Origami Glider Toggle Pill -->
+                    <button id="gliderToggleBtn" type="button" class="glider-toggle active" aria-pressed="true" title="Toggle Origami Paper Plane Cursor Follower">
+                        <span>✈️ Glider: On</span>
+                    </button>
 
-      <section class="content-panel section-panel process-panel scroll-panel" id="process">
-        <div class="panel-head">
-          <p class="eyebrow">Journey</p>
-          <h3>An academic and personal journey shaped by steady learning, technical curiosity, and consistency.</h3>
-        </div>
-        <div class="timeline-list">
-          <article class="timeline-row">
-            <span class="timeline-mark">2022</span>
-            <div>
-              <h4>BCA Foundation</h4>
-              <p>Started Bachelor of Computer Application at JSS CACS, Mysore and built a strong academic base in computer applications, programming, and software fundamentals.</p>
-            </div>
-          </article>
-          <article class="timeline-row">
-            <span class="timeline-mark">2025</span>
-            <div>
-              <h4>MCA Progress</h4>
-              <p>Continued my learning through Master of Computer Application at N.M.A.M Institute of Technology, Nitte, while improving backend development, tools usage, and project-building confidence.</p>
-            </div>
-          </article>
-          <article class="timeline-row">
-            <span class="timeline-mark">Beyond</span>
-            <div>
-              <h4>Achievements And Interests</h4>
-              <p>Represented my district in division-level throwball and completed JR level lessons in tabla, reflecting discipline, focus, and commitment beyond academics.</p>
-            </div>
-          </article>
-        </div>
-      </section>
+                    <!-- Light / Dark Mode Toggle -->
+                    <button id="themeBtn" type="button" class="icon-btn" aria-label="Toggle Light and Dark Mode">
+                        <svg id="iconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                        <svg id="iconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="display:none;">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                    </button>
 
-      <section class="content-panel section-panel contact-panel scroll-panel" id="contact">
-        <div class="panel-head">
-          <p class="eyebrow">Connect</p>
-          <h3>Open to opportunities where I can learn fast, contribute well, and grow as a developer.</h3>
-        </div>
-        <div class="contact-layout">
-          <p class="body-copy contact-copy">
-            If you are looking for a motivated entry-level developer with a strong foundation in Java, Spring Boot, backend systems, and problem solving, I would be glad to connect and discuss opportunities.
-          </p>
-          <div class="contact-grid">
-            <a href="mailto:goutamkambigar@gmail.com">goutamkambigar@gmail.com</a>
-            <a href="tel:+919242288471">+91 9242288471</a>
-            <a href="https://www.linkedin.com/in/goutam-hegde-209283289/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
-            <a href="https://github.com/GoutamHegde5" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-          </div>
-        </div>
-      </section>
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileBtn" type="button" class="icon-btn mobile-toggle" aria-label="Toggle Menu">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <path stroke-linecap="round" d="M4 7h16M4 17h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
 
-      <section class="content-panel section-panel photo-tease-panel scroll-panel" id="photo-tease">
-        <div class="panel-head">
-          <p class="eyebrow">Bonus</p>
-          <h3>I am parttime photographer want to see some sample took by me ?</h3>
+            <div id="mobileDrawer" class="mobile-drawer">
+                <a href="#work" class="mobile-link">Work</a>
+                <a href="#stack" class="mobile-link">Stack</a>
+                <a href="#terminal" class="mobile-link">Interactive CLI</a>
+                <a href="#beyond" class="mobile-link">Beyond</a>
+                <a href="#contact" class="mobile-link">Contact</a>
+            </div>
         </div>
-        <div class="photo-tease-box">
-          <div class="photo-actions" id="photo-actions">
-            <a class="photo-yes" href="photography.html" id="photo-yes-btn">Yes</a>
-            <button class="photo-no" type="button" id="photo-no-btn" aria-label="No option">No</button>
-          </div>
-          <p class="photo-status" id="photo-status" aria-live="polite"></p>
-        </div>
-      </section>
+    </header>
+
+    <main>
+        <!-- =========================================================
+             PLAYFUL KINETIC HERO
+             ========================================================= -->
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Left Column -->
+                    <div>
+                        <button id="statusBadge" type="button" class="status-badge hero-pop" style="--delay: 40ms;">
+                            <span class="pulse-dot"></span>
+                            <span>MCA @ NMAMIT Nitte (8.3 CGPA) &middot; Java Backend &amp; Security</span>
+                            <span class="wave-hand" aria-hidden="true">👋</span>
+                        </button>
+
+                        <h1 class="hero-title hero-pop" style="--delay: 120ms;">
+                            Engineering <span class="accent-serif">secure</span><br>
+                            Spring backends &amp;<br>
+                            scalable web apps.
+                        </h1>
+
+                        <div class="role-typer-wrap hero-pop" style="--delay: 165ms;" aria-live="polite">
+                            <span>&gt;_</span>
+                            <span id="roleTyper">Java Backend Engineer</span>
+                            <span class="typer-cursor" aria-hidden="true"></span>
+                        </div>
+
+                        <p class="hero-bio hero-pop" style="--delay: 200ms;">
+                            Hi, I&rsquo;m <strong>Goutam Hegde</strong> — a Backend &amp; Full-Stack Developer specializing in <strong>Java, Spring Boot, Spring Security, Hibernate &amp; Docker</strong>. Currently pursuing my <strong>MCA at N.M.A.M Institute of Technology (8.3 CGPA)</strong> with hands-on <strong>CyberSecurity internship</strong> experience.
+                        </p>
+
+                        <!-- Interactive Floating Role / Skill Pills -->
+                        <div class="hobby-pills hero-pop" style="--delay: 270ms;">
+                            <button type="button" class="hobby-pill">☕ Java &amp; Spring Boot</button>
+                            <button type="button" class="hobby-pill">🔐 Spring Security &amp; JWT</button>
+                            <button type="button" class="hobby-pill">🐳 Docker &amp; Kubernetes</button>
+                            <button type="button" class="hobby-pill">🛡️ Burp Suite &amp; Nmap</button>
+                            <button type="button" class="hobby-pill">🏐 District Throwball</button>
+                        </div>
+
+                        <div class="hero-actions hero-pop" style="--delay: 340ms;">
+                            <a href="#work" class="btn-primary magnetic">
+                                <span>Explore Projects</span>
+                                <span aria-hidden="true">&rarr;</span>
+                            </a>
+                            <button id="heroCopyBtn" type="button" class="btn-secondary magnetic">
+                                <span>Copy Email</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Live Interactive Full-Stack Architecture & Data-Packet Simulator -->
+                    <div class="showcase-stage hero-pop" style="--delay: 220ms;">
+                        <div id="archCard" class="arch-card" aria-label="Interactive Full-Stack Architecture Simulator">
+                            <div class="arch-hud-top">
+                                <span class="arch-badge">
+                                    <span class="arch-dot"></span>
+                                    <span id="archTelemetry">LIVE SYSTEM &middot; 14ms &middot; 200 OK</span>
+                                </span>
+                                <span class="arch-badge">DRAG OR CLICK NODES</span>
+                            </div>
+
+                            <canvas id="archCanvas"></canvas>
+
+                            <div class="arch-hud-bottom" role="tablist" aria-label="Architecture Simulation Modes">
+                                <button type="button" class="sim-pill active" data-sim="fullstack">⚡ Spring MVC</button>
+                                <button type="button" class="sim-pill" data-sim="security">🔐 JWT / OAuth</button>
+                                <button type="button" class="sim-pill" data-sim="cloud">🐳 Docker K8s</button>
+                                <button type="button" class="sim-pill" data-sim="spike">🚀 Traffic Spike</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             ANIMATED COUNT-UP METRICS RIBBON
+             ========================================================= -->
+        <section class="metrics-section" aria-label="Key Engineering Highlights">
+            <div class="container">
+                <div class="metrics-grid reveal">
+                    <div class="metric-card" style="--m-accent: var(--c1);">
+                        <span class="metric-num" data-count="8.3" data-decimals="1">0.0</span>
+                        <span class="metric-label">MCA CGPA &middot; NMAMIT</span>
+                    </div>
+                    <div class="metric-card" style="--m-accent: var(--c2);">
+                        <span class="metric-num" data-count="16" data-suffix="w">0w</span>
+                        <span class="metric-label">CyberSec Internships</span>
+                    </div>
+                    <div class="metric-card" style="--m-accent: var(--c3);">
+                        <span class="metric-num" data-count="500" data-suffix="+">0+</span>
+                        <span class="metric-label">E-Commerce Catalog</span>
+                    </div>
+                    <div class="metric-card" style="--m-accent: var(--c4);">
+                        <span class="metric-num" data-count="100" data-suffix="%">0%</span>
+                        <span class="metric-label">Zero Active Backlogs</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             DUAL-ROW OPPOSING TECH MARQUEE
+             ========================================================= -->
+        <section id="stack" class="marquee-section" aria-label="Technology Stack">
+            <div class="marquee-row">
+                <div class="marquee-track marquee-left">
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Java</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>Spring Boot</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>Spring Security</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Hibernate</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Spring Data JPA</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>JWT Auth</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>C</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>DSA &amp; OOP</span>
+                    <!-- Duplicate for seamless loop -->
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Java</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>Spring Boot</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>Spring Security</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Hibernate</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Spring Data JPA</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>JWT Auth</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>C</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>DSA &amp; OOP</span>
+                </div>
+            </div>
+
+            <div class="marquee-row">
+                <div class="marquee-track marquee-right">
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>MySQL</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>MongoDB</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Docker</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Kubernetes</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>React &amp; JSP</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>HTML5 &amp; CSS3</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Nmap &amp; Burp Suite</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Git &amp; Postman</span>
+                    <!-- Duplicate for seamless loop -->
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>MySQL</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>MongoDB</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Docker</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Kubernetes</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c2)"></span>React &amp; JSP</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c3)"></span>HTML5 &amp; CSS3</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c1)"></span>Nmap &amp; Burp Suite</span>
+                    <span class="tech-pill"><span class="t-dot" style="background:var(--c4)"></span>Git &amp; Postman</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BENTO PROJECT GRID
+             ========================================================= -->
+        <section id="work" class="section">
+            <div class="container">
+                <div class="reveal">
+                    <div class="section-eyebrow">01 &middot; Selected Work</div>
+                    <h2 class="section-title">Projects &amp; Security Experience</h2>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- Project 1: Portfolyx -->
+                    <article class="project-card pc-1 span-7 reveal" data-project="portfolyx" tabindex="0" role="button">
+                        <div>
+                            <div class="card-accent-bar"></div>
+                            <div class="card-top">
+                                <span class="card-badge">Jun 2026 &ndash; Aug 2026</span>
+                                <span class="card-num">01</span>
+                            </div>
+                            <h3 class="card-title">Portfolyx &mdash; Student Portfolio Platform</h3>
+                            <p class="card-desc">Multi-role web platform built with Spring Boot and Hibernate to manage student portfolios and track project milestones, secured with Spring Security (RBAC) and a responsive React UI.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="tag-row">
+                                <span class="tag-chip">Java</span>
+                                <span class="tag-chip">Spring Boot</span>
+                                <span class="tag-chip">Spring Security</span>
+                                <span class="tag-chip">Hibernate</span>
+                                <span class="tag-chip">MySQL</span>
+                            </div>
+                            <span class="card-cta">Case Study &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Mushroom Buy -->
+                    <article class="project-card pc-2 span-5 reveal" data-project="mushroombuy" tabindex="0" role="button">
+                        <div>
+                            <div class="card-accent-bar"></div>
+                            <div class="card-top">
+                                <span class="card-badge">Mar 2026 &ndash; May 2026</span>
+                                <span class="card-num">02</span>
+                            </div>
+                            <h3 class="card-title">Mushroom Buy &mdash; E-Commerce App</h3>
+                            <p class="card-desc">Modular Spring Boot (MVC) e-commerce backend supporting a dynamic catalog of 500+ products with Google OAuth SSO, payment gateways, and optimized MySQL endpoints.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="tag-row">
+                                <span class="tag-chip">Spring Boot</span>
+                                <span class="tag-chip">Google OAuth</span>
+                                <span class="tag-chip">MySQL</span>
+                                <span class="tag-chip">REST APIs</span>
+                            </div>
+                            <span class="card-cta">Case Study &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: SocialConnectApp -->
+                    <article class="project-card pc-3 span-5 reveal" data-project="socialconnect" tabindex="0" role="button">
+                        <div>
+                            <div class="card-accent-bar"></div>
+                            <div class="card-top">
+                                <span class="card-badge">Sep 2025 &ndash; Jan 2026</span>
+                                <span class="card-num">03</span>
+                            </div>
+                            <h3 class="card-title">SocialConnectApp &mdash; Social API</h3>
+                            <p class="card-desc">Scalable social networking API engineered with Spring Boot and MongoDB for concurrent traffic, secured via stateless JWT sessions and containerized with Docker.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="tag-row">
+                                <span class="tag-chip">Spring Boot</span>
+                                <span class="tag-chip">JWT</span>
+                                <span class="tag-chip">MongoDB</span>
+                                <span class="tag-chip">Docker</span>
+                            </div>
+                            <span class="card-cta">Case Study &rarr;</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 4: CyberSecurity Internships -->
+                    <article class="project-card pc-4 span-7 reveal" data-project="cybersec" tabindex="0" role="button">
+                        <div>
+                            <div class="card-accent-bar"></div>
+                            <div class="card-top">
+                                <span class="card-badge">Internships &middot; 16 Weeks Total</span>
+                                <span class="card-num">04</span>
+                            </div>
+                            <h3 class="card-title">CyberSecurity Internships (Elevate Labs &amp; Internzlearn)</h3>
+                            <p class="card-desc">Conducted ethical hacking, penetration testing, vulnerability assessments, and port exploitation using Nmap, Wireshark, and Burp Suite across two hands-on security internships.</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="tag-row">
+                                <span class="tag-chip">Nmap</span>
+                                <span class="tag-chip">Wireshark</span>
+                                <span class="tag-chip">Burp Suite</span>
+                                <span class="tag-chip">PenTesting</span>
+                            </div>
+                            <span class="card-cta">View Details &rarr;</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             INTERACTIVE BACKEND & CYBERSECURITY CLI TERMINAL
+             ========================================================= -->
+        <section id="terminal" class="section">
+            <div class="container">
+                <div class="reveal">
+                    <div class="section-eyebrow">01.5 &middot; Interactive Sandbox</div>
+                    <h2 class="section-title">Explore via <span class="accent-serif">Command Line</span></h2>
+                </div>
+
+                <div class="terminal-window reveal">
+                    <div class="terminal-topbar">
+                        <div class="traffic-dots" aria-hidden="true">
+                            <span style="background:#FF5F56"></span>
+                            <span style="background:#FFBD2E"></span>
+                            <span style="background:#27C93F"></span>
+                        </div>
+                        <span class="terminal-title">goutam@spring-sec-node: ~/portfolio</span>
+                        <span style="font-family:var(--font-mono); font-size:0.68rem; color:#34D399; font-weight:700;">SSH LIVE</span>
+                    </div>
+
+                    <!-- One-Tap Command Chips (Great for Mobile & Desktop) -->
+                    <div class="term-chips" role="group" aria-label="Quick Terminal Commands">
+                        <button type="button" class="term-chip" data-cmd="whoami">whoami</button>
+                        <button type="button" class="term-chip" data-cmd="skills">skills</button>
+                        <button type="button" class="term-chip" data-cmd="projects">projects</button>
+                        <button type="button" class="term-chip" data-cmd="nmap --scan">nmap --scan</button>
+                        <button type="button" class="term-chip" data-cmd="certs">certs</button>
+                        <button type="button" class="term-chip" data-cmd="clear">clear</button>
+                    </div>
+
+                    <div id="termOutput" class="terminal-body" aria-live="polite">
+                        <div class="term-line"><span class="term-prompt">goutam@portfolio:~$</span> Welcome! Tap any chip above or type <span class="term-accent">help</span> to inspect my backend &amp; security profile.</div>
+                    </div>
+
+                    <form id="termForm" class="term-input-row" autocomplete="off">
+                        <span class="term-prompt">$</span>
+                        <input id="termInput" type="text" class="term-input" placeholder="Type a command (e.g. nmap --scan)..." aria-label="Terminal Command Input">
+                        <button type="submit" class="term-run-btn">Run</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             BEYOND THE CODE — EDUCATION, INTERNSHIPS, CERTS & SPORTS
+             ========================================================= -->
+        <section id="beyond" class="section">
+            <div class="container">
+                <div class="reveal">
+                    <div class="section-eyebrow">02 &middot; Credentials &amp; Beyond</div>
+                    <h2 class="section-title">Education, Security &amp; Athletics</h2>
+                </div>
+
+                <div class="beyond-grid">
+                    <!-- 1. Education: MCA & BCA -->
+                    <div class="beyond-card bc-1 reveal">
+                        <div class="beyond-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <span class="beyond-kicker">MCA (8.3) &middot; BCA (7.92)</span>
+                        <h3 class="beyond-title">NMAMIT &amp; JSS College</h3>
+                        <p class="beyond-desc">Pursuing MCA at N.M.A.M Institute of Technology (2025&ndash;Present, no active backlogs) after completing BCA at JSS College of Arts, Commerce &amp; Science (2022&ndash;2025).</p>
+                    </div>
+
+                    <!-- 2. CyberSecurity Internships (Interactive Scan Pulse) -->
+                    <div id="securityCard" class="beyond-card bc-2 reveal" role="button" tabindex="0" style="cursor: pointer;">
+                        <div class="shutter-flash" aria-hidden="true"></div>
+                        <div class="beyond-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="M9 12l2 2 4-4"></path>
+                            </svg>
+                        </div>
+                        <span class="beyond-kicker">Elevate Labs &middot; Internzlearn</span>
+                        <h3 class="beyond-title">Security Internships</h3>
+                        <p id="securityCaption" class="beyond-desc">16 weeks of ethical hacking, network scanning, and vulnerability testing with Nmap, Wireshark &amp; Burp Suite. Click to cycle highlights!</p>
+                    </div>
+
+                    <!-- 3. Certifications (Google & EC-Council) -->
+                    <div id="certCard" class="beyond-card bc-3 reveal" role="button" tabindex="0" style="cursor: pointer;">
+                        <div class="beyond-icon">
+                            <span class="tabla-ripple"></span>
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="8" r="6"></circle>
+                                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+                            </svg>
+                        </div>
+                        <span class="beyond-kicker">Google &amp; EC-Council 🔊</span>
+                        <h3 class="beyond-title">Certifications</h3>
+                        <p class="beyond-desc">Certified in Automated SQL Injection Attack (EC-Council) and Foundation of CyberSecurity Professional Certificate (Google). Click to verify!</p>
+                    </div>
+
+                    <!-- 4. District Throwball Representative -->
+                    <div id="sportsCard" class="beyond-card bc-4 reveal" role="button" tabindex="0" style="cursor: pointer;">
+                        <div class="beyond-icon">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="beyond-kicker">Division-Level &middot; Click +1 Pt</span>
+                        <h3 class="beyond-title">District Throwball</h3>
+                        <p class="beyond-desc">Represented the district in division-level Throwball competition—bringing team synergy, focus, and grit to every engineering sprint.</p>
+                        <div class="streak-badge">🏐 <span id="repCount">21</span> Match Points</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             CONTACT SECTION & FOOTER
+             ========================================================= -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-wrap reveal">
+                    <div>
+                        <div class="section-eyebrow">03 &middot; Get in Touch</div>
+                        <h2 class="section-title">Let&rsquo;s build something <span class="accent-serif">memorable</span>.</h2>
+                        <p style="color: var(--text-secondary); max-width: 440px;">
+                            Open to Java Backend, Full-Stack, and CyberSecurity opportunities. Let&rsquo;s connect and build resilient software together.
+                        </p>
+
+                        <div class="email-pill">
+                            <span id="emailAddress" style="font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600;">goutamkambigar@gmail.com</span>
+                            <button id="copyBtn" type="button" class="copy-btn">Copy Email</button>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/GoutamHegde5" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+                            <a href="https://www.linkedin.com/in/goutam-hegde-209283289/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <div>
+                            <label for="nameInput" class="form-label">Name</label>
+                            <input id="nameInput" type="text" required placeholder="Your name" class="form-input">
+                        </div>
+                        <div>
+                            <label for="emailInput" class="form-label">Email</label>
+                            <input id="emailInput" type="email" required placeholder="you@domain.com" class="form-input">
+                        </div>
+                        <div>
+                            <label for="msgInput" class="form-label">Message</label>
+                            <textarea id="msgInput" rows="4" required placeholder="Tell me about your project or idea..." class="form-input" style="resize: vertical;"></textarea>
+                        </div>
+                        <button id="submitBtn" type="submit" class="btn-primary magnetic" style="justify-content: center; width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <footer class="footer">
+                    <span>&copy; <span id="yearSpan"></span> Goutam Hegde. Built with pure HTML, CSS &amp; JS.</span>
+                    <span>MCA &middot; N.M.A.M Institute of Technology (2025&ndash;Present)</span>
+                </footer>
+            </div>
+        </section>
     </main>
-  </div>
 
-  <div class="gallery-launch-overlay" id="gallery-launch-overlay" aria-hidden="true"></div>
-  <script src="script.js"></script>
+    <!-- Project Case Study Modal -->
+    <div id="projectModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+        <div class="modal-box">
+            <button id="modalClose" type="button" class="modal-close" aria-label="Close Modal">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+            <span id="mBadge" class="card-badge" style="display:inline-block; margin-bottom:0.9rem;"></span>
+            <h3 id="mTitle" style="font-weight: 800; font-size: 1.9rem; line-height: 1.15; margin-bottom: 0.7rem;"></h3>
+            <p id="mSummary" style="color: var(--text-secondary); margin-bottom: 1.35rem;"></p>
+            <div style="padding: 1.15rem; border-radius: 1rem; background: var(--c1-soft); border: 2px solid var(--ink); margin-bottom: 1.35rem;">
+                <h4 style="font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; margin-bottom: 0.6rem;">Key Engineering Highlights</h4>
+                <ul id="mHighlights" style="padding-left: 1.15rem; color: var(--text-secondary); font-size: 0.9rem; display: flex; flex-direction: column; gap: 0.4rem;"></ul>
+            </div>
+            <div id="mTags" class="tag-row"></div>
+        </div>
+    </div>
 
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Mobile Thumb-Friendly Bottom Quick-Nav Dock -->
+    <nav class="mobile-dock" aria-label="Mobile Quick Navigation">
+        <a href="#hero" class="dock-link active" data-section="hero">Home</a>
+        <a href="#work" class="dock-link" data-section="work">Work</a>
+        <a href="#terminal" class="dock-link" data-section="terminal">CLI</a>
+        <a href="#beyond" class="dock-link" data-section="beyond">Beyond</a>
+        <a href="#contact" class="dock-link" data-section="contact">Contact</a>
+    </nav>
+
+    <script>
+        (function () {
+            'use strict';
+
+            const html = document.documentElement;
+            document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+            // Helper: Read active harmony colors from CSS custom properties
+            function getHarmonyColors() {
+                const s = getComputedStyle(html);
+                return [
+                    s.getPropertyValue('--c1').trim() || '#0F6E53',
+                    s.getPropertyValue('--c2').trim() || '#E85D2A',
+                    s.getPropertyValue('--c3').trim() || '#7A2E6C',
+                    s.getPropertyValue('--c4').trim() || '#0F6E53'
+                ];
+            }
+
+            // Toast Notification
+            const toastEl = document.getElementById('toast');
+            let toastTimer;
+            function showToast(msg) {
+                toastEl.textContent = msg;
+                toastEl.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2600);
+            }
+
+            // Detect fine pointer (mouse/trackpad) for desktop-only interactive FX
+            const isFinePointer = window.matchMedia('(pointer: fine)').matches;
+
+            // =========================================================
+            // 1. SCROLL PROGRESS BAR, ACTIVE NAV & SCROLL REVEALS
+            // =========================================================
+            const scrollProgress = document.getElementById('scrollProgress');
+            const navLinks = document.querySelectorAll('.nav-link[data-section], .dock-link[data-section]');
+            const trackedSections = Array.from(new Set(
+                Array.from(navLinks).map(link => document.getElementById(link.dataset.section)).filter(Boolean)
+            ));
+
+            function updateScrollUI() {
+                const scrollTop = window.scrollY || document.documentElement.scrollTop;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+                if (scrollProgress) scrollProgress.style.width = pct + '%';
+
+                let currentId = 'hero';
+                const offset = window.innerHeight * 0.35;
+                trackedSections.forEach(sec => {
+                    if (sec.offsetTop - offset <= scrollTop) {
+                        currentId = sec.id;
+                    }
+                });
+                navLinks.forEach(link => {
+                    link.classList.toggle('active', link.dataset.section === currentId);
+                });
+            }
+            window.addEventListener('scroll', updateScrollUI, { passive: true });
+            updateScrollUI();
+
+            // Hero Role Typewriter Animation
+            (function initRoleTyper() {
+                const el = document.getElementById('roleTyper');
+                if (!el) return;
+                const roles = [
+                    'Java & Spring Boot Developer',
+                    'Spring Security & JWT Architect',
+                    'CyberSecurity Intern (Nmap / Burp)',
+                    'Docker & Kubernetes Builder'
+                ];
+                let rIdx = 0, cIdx = roles[0].length, deleting = true;
+                setTimeout(function tick() {
+                    const current = roles[rIdx];
+                    if (deleting) {
+                        cIdx--;
+                        el.textContent = current.slice(0, cIdx);
+                        if (cIdx <= 0) {
+                            deleting = false;
+                            rIdx = (rIdx + 1) % roles.length;
+                            setTimeout(tick, 340);
+                            return;
+                        }
+                        setTimeout(tick, 32);
+                    } else {
+                        cIdx++;
+                        el.textContent = current.slice(0, cIdx);
+                        if (cIdx >= current.length) {
+                            deleting = true;
+                            setTimeout(tick, 1850);
+                            return;
+                        }
+                        setTimeout(tick, 58);
+                    }
+                }, 1600);
+            })();
+
+            // Animated Count-Up Metrics
+            function animateMetric(el) {
+                if (el.dataset.counted) return;
+                el.dataset.counted = '1';
+                const target = parseFloat(el.dataset.count || '0');
+                const decimals = parseInt(el.dataset.decimals || '0', 10);
+                const suffix = el.dataset.suffix || '';
+                const duration = 1100;
+                const start = performance.now();
+                function step(now) {
+                    const progress = Math.min(1, (now - start) / duration);
+                    const eased = 1 - Math.pow(1 - progress, 3);
+                    const val = (target * eased).toFixed(decimals);
+                    el.textContent = val + suffix;
+                    if (progress < 1) requestAnimationFrame(step);
+                }
+                requestAnimationFrame(step);
+            }
+
+            // IntersectionObserver for .reveal elements + Code-Decode Eyebrow Scramble
+            const decodeChars = '01<>/{}[]#$%@*+=';
+            function scrambleDecode(el) {
+                if (!el || el.dataset.decoded) return;
+                el.dataset.decoded = '1';
+                const target = el.textContent;
+                let frame = 0;
+                const totalFrames = 18;
+                const timer = setInterval(() => {
+                    frame++;
+                    const progress = frame / totalFrames;
+                    let out = '';
+                    for (let i = 0; i < target.length; i++) {
+                        if (target[i] === ' ' || target[i] === '·') {
+                            out += target[i];
+                        } else if (i < Math.floor(progress * target.length)) {
+                            out += target[i];
+                        } else {
+                            out += decodeChars[Math.floor(Math.random() * decodeChars.length)];
+                        }
+                    }
+                    el.textContent = out;
+                    if (frame >= totalFrames) {
+                        el.textContent = target;
+                        clearInterval(timer);
+                    }
+                }, 28);
+            }
+
+            const revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            const eyebrow = entry.target.querySelector('.section-eyebrow');
+                            if (eyebrow) scrambleDecode(eyebrow);
+                            entry.target.querySelectorAll('.metric-num').forEach(animateMetric);
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                revealEls.forEach(el => revealObserver.observe(el));
+            } else {
+                revealEls.forEach(el => {
+                    el.classList.add('visible');
+                    el.querySelectorAll('.metric-num').forEach(animateMetric);
+                });
+            }
+
+            // Mobile Tap-to-Sparkle Feedback (makes touch interactions lively!)
+            if (!isFinePointer) {
+                window.addEventListener('touchstart', (e) => {
+                    if (e.touches && e.touches[0]) {
+                        spawnSparkles(e.touches[0].clientX, e.touches[0].clientY, 6);
+                    }
+                }, { passive: true });
+            }
+
+            // =========================================================
+            // 6. INTERACTIVE CLI TERMINAL ENGINE
+            // =========================================================
+            (function initTerminal() {
+                const output = document.getElementById('termOutput');
+                const form = document.getElementById('termForm');
+                const input = document.getElementById('termInput');
+                const chips = document.querySelectorAll('.term-chip');
+                if (!output || !form || !input) return;
+
+                const responses = {
+                    help: [
+                        'Available commands: <span class="term-accent">whoami</span>, <span class="term-accent">skills</span>, <span class="term-accent">projects</span>, <span class="term-accent">nmap --scan</span>, <span class="term-accent">certs</span>, <span class="term-accent">contact</span>, <span class="term-accent">clear</span>'
+                    ],
+                    whoami: [
+                        'Name: <span class="term-accent">Goutam Hegde</span> | Role: Java Backend &amp; Full-Stack Developer',
+                        'Education: MCA @ N.M.A.M Institute of Technology (8.3 CGPA) &middot; BCA @ JSS College (7.92 CGPA)',
+                        'Focus: Spring Boot, Spring Security (RBAC/JWT/OAuth), Docker, Kubernetes &amp; Ethical Hacking.'
+                    ],
+                    skills: [
+                        '[Backend] Java, C, Spring Boot, Spring Security, Hibernate, Spring Data JPA, JWT Auth',
+                        '[Data &amp; Ops] MySQL, MongoDB, Docker, Kubernetes, Git, Postman',
+                        '[Security] Nmap, Wireshark, Burp Suite, Penetration Testing, Vulnerability Assessment'
+                    ],
+                    projects: [
+                        '01. <span class="term-accent">Portfolyx</span> — Multi-role Student Portfolio Platform (Spring Boot, RBAC, Hibernate, React)',
+                        '02. <span class="term-accent">Mushroom Buy</span> — 500+ Product E-Commerce Backend (Spring MVC, Google OAuth, MySQL)',
+                        '03. <span class="term-accent">SocialConnectApp</span> — Scalable Social API (Spring Boot, JWT, MongoDB, Docker)'
+                    ],
+                    'nmap --scan': [
+                        'Starting Nmap 7.94 scan on <span class="term-accent">goutam-spring-cluster.local</span>...',
+                        'PORT     STATE  SERVICE       SECURITY',
+                        '443/tcp  open   https/spring  TLS 1.3 + JWT Stateless Auth [OK]',
+                        '8080/tcp open   rest-api      Spring Security RBAC Active  [OK]',
+                        '3306/tcp closed mysql-db      Isolated in Docker Network   [SECURE]',
+                        '<span class="term-prompt">Scan complete:</span> 0 critical vulnerabilities found.'
+                    ],
+                    certs: [
+                        '🏅 Automated SQL Injection Attack — <span class="term-accent">EC-Council</span>',
+                        '🏅 Foundation of CyberSecurity Professional Certificate — <span class="term-accent">Google</span>',
+                        '🏐 Athletics: District-level Throwball Representative'
+                    ],
+                    contact: [
+                        'Email: <span class="term-accent">goutamkambigar@gmail.com</span>',
+                        'GitHub: github.com/GoutamHegde5 | LinkedIn: linkedin.com/in/goutam-hegde-209283289/'
+                    ]
+                };
+
+                function appendLine(htmlText) {
+                    const div = document.createElement('div');
+                    div.className = 'term-line';
+                    div.innerHTML = htmlText;
+                    output.appendChild(div);
+                    output.scrollTop = output.scrollHeight;
+                }
+
+                function runCommand(raw) {
+                    const cmd = raw.trim().toLowerCase();
+                    if (!cmd) return;
+                    if (cmd === 'clear') {
+                        output.innerHTML = '';
+                        appendLine('<span class="term-prompt">goutam@portfolio:~$</span> Terminal cleared. Tap a chip or type <span class="term-accent">help</span>.');
+                        return;
+                    }
+                    appendLine(`<span class="term-prompt">goutam@portfolio:~$</span> ${raw.replace(/</g, '&lt;')}`);
+                    const lines = responses[cmd];
+                    if (lines) {
+                        lines.forEach((line, idx) => {
+                            setTimeout(() => appendLine(line), idx * 110);
+                        });
+                    } else {
+                        appendLine(`Command not found: <span class="term-accent">${raw.replace(/</g, '&lt;')}</span>. Try <span class="term-accent">help</span> or <span class="term-accent">nmap --scan</span>.`);
+                    }
+                }
+
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    runCommand(input.value);
+                    input.value = '';
+                });
+
+                chips.forEach(chip => {
+                    chip.addEventListener('click', (e) => {
+                        runCommand(chip.dataset.cmd);
+                        spawnSparkles(e.clientX, e.clientY, 6);
+                    });
+                });
+            })();
+
+            // =========================================================
+            // 7. CREDENTIALS & BEYOND INTERACTIVE CARDS
+            // =========================================================
+            // 2. FULL-SCREEN FX CANVAS (ORIGAMI GLIDER, SPARKLES & CONFETTI)
+            // =========================================================
+            const fxCanvas = document.getElementById('fxCanvas');
+            const fxCtx = fxCanvas.getContext('2d');
+            let fxW = window.innerWidth;
+            let fxH = window.innerHeight;
+
+            function resizeFxCanvas() {
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                fxW = window.innerWidth;
+                fxH = window.innerHeight;
+                fxCanvas.width = Math.floor(fxW * dpr);
+                fxCanvas.height = Math.floor(fxH * dpr);
+                fxCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            resizeFxCanvas();
+            window.addEventListener('resize', resizeFxCanvas);
+
+            const fxParticles = [];
+
+            function spawnSparkles(x, y, count = 10) {
+                const colors = getHarmonyColors();
+                for (let i = 0; i < count; i++) {
+                    const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.5;
+                    const speed = 1.8 + Math.random() * 3.8;
+                    fxParticles.push({
+                        type: 'sparkle',
+                        x, y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        size: 2.5 + Math.random() * 3.5,
+                        color: colors[i % colors.length],
+                        life: 1,
+                        decay: 0.025 + Math.random() * 0.02
+                    });
+                }
+            }
+
+            function launchConfetti(x, y) {
+                const colors = getHarmonyColors();
+                for (let i = 0; i < 42; i++) {
+                    const angle = -Math.PI / 2 + (Math.random() - 0.5) * 2.1;
+                    const speed = 4 + Math.random() * 7;
+                    fxParticles.push({
+                        type: 'confetti',
+                        x, y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed - 2,
+                        w: 5 + Math.random() * 5,
+                        h: 3 + Math.random() * 4,
+                        rot: Math.random() * Math.PI * 2,
+                        vRot: (Math.random() - 0.5) * 0.25,
+                        color: colors[i % colors.length],
+                        life: 1,
+                        decay: 0.012 + Math.random() * 0.008
+                    });
+                }
+            }
+
+            // 3D-Shaded Origami Paper Plane Glider
+            const gliderToggleBtn = document.getElementById('gliderToggleBtn');
+            let gliderEnabled = isFinePointer;
+
+            const plane = {
+                x: fxW * 0.5,
+                y: fxH * 0.5,
+                tx: fxW * 0.5,
+                ty: fxH * 0.5,
+                angle: -0.4,
+                bank: 0,
+                roll: 0,
+                visible: false,
+                scale: 0,
+                lastMoveTime: 0,
+                trail: []
+            };
+
+            function dissolvePlane() {
+                const colors = getHarmonyColors();
+                for (let i = 0; i < 14; i++) {
+                    const a = Math.random() * Math.PI * 2;
+                    const sp = 1.4 + Math.random() * 3.2;
+                    fxParticles.push({
+                        type: 'triangle',
+                        x: plane.x,
+                        y: plane.y,
+                        vx: Math.cos(a) * sp,
+                        vy: Math.sin(a) * sp - 0.6,
+                        size: 5 + Math.random() * 6,
+                        rot: Math.random() * Math.PI * 2,
+                        vRot: (Math.random() - 0.5) * 0.18,
+                        color: i % 3 === 0 ? '#FFFFFF' : colors[i % colors.length],
+                        life: 1,
+                        decay: 0.025 + Math.random() * 0.015
+                    });
+                }
+                fxParticles.push({
+                    type: 'ring',
+                    x: plane.x,
+                    y: plane.y,
+                    vx: 0, vy: 0,
+                    size: 6,
+                    growth: 4.5,
+                    color: colors[0],
+                    life: 0.85,
+                    decay: 0.04
+                });
+            }
+
+            if (gliderToggleBtn) {
+                gliderToggleBtn.addEventListener('click', () => {
+                    gliderEnabled = !gliderEnabled;
+                    gliderToggleBtn.classList.toggle('active', gliderEnabled);
+                    gliderToggleBtn.setAttribute('aria-pressed', String(gliderEnabled));
+                    gliderToggleBtn.innerHTML = gliderEnabled ? '<span>✈️ Glider: On</span>' : '<span>✈️ Glider: Off</span>';
+                    if (!gliderEnabled && plane.visible) {
+                        dissolvePlane();
+                        plane.visible = false;
+                        plane.scale = 0;
+                        plane.trail.length = 0;
+                    }
+                });
+            }
+
+            if (isFinePointer) {
+                window.addEventListener('mousemove', (e) => {
+                    if (!gliderEnabled) return;
+                    plane.tx = e.clientX;
+                    plane.ty = e.clientY;
+                    plane.lastMoveTime = performance.now();
+                    if (!plane.visible) {
+                        plane.x = e.clientX - 24;
+                        plane.y = e.clientY + 14;
+                        plane.visible = true;
+                    }
+                }, { passive: true });
+
+                window.addEventListener('mousedown', (e) => {
+                    if (!gliderEnabled || !plane.visible) return;
+                    plane.roll = Math.PI * 2;
+                    spawnSparkles(plane.x, plane.y, 8);
+                });
+            }
+
+            function drawOrigamiPlane(ctx, p, colors) {
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.angle);
+                const s = p.scale;
+                const rollScale = Math.cos(p.roll);
+                ctx.scale(s, s * (0.35 + 0.65 * Math.abs(rollScale)));
+
+                // Soft altitude shadow
+                ctx.save();
+                ctx.translate(6, 16);
+                ctx.fillStyle = 'rgba(0, 0, 0, 0.14)';
+                ctx.beginPath();
+                ctx.moveTo(20, 0);
+                ctx.lineTo(-14, -12);
+                ctx.lineTo(-8, 0);
+                ctx.lineTo(-14, 12);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+
+                const bankShift = Math.max(-5, Math.min(5, p.bank * 14));
+
+                // Left upper wing (bright white)
+                ctx.fillStyle = '#FFFFFF';
+                ctx.strokeStyle = '#141716';
+                ctx.lineWidth = 1.4;
+                ctx.beginPath();
+                ctx.moveTo(22, 0);
+                ctx.lineTo(-14, -14 + bankShift * 0.4);
+                ctx.lineTo(-8, -2);
+                ctx.closePath();
+                ctx.fill();
+                ctx.stroke();
+
+                // Right lower wing (shaded cool gray)
+                ctx.fillStyle = '#E5ECE9';
+                ctx.beginPath();
+                ctx.moveTo(22, 0);
+                ctx.lineTo(-14, 14 + bankShift * 0.4);
+                ctx.lineTo(-8, 2);
+                ctx.closePath();
+                ctx.fill();
+                ctx.stroke();
+
+                // Inner folded fuselage crease (harmony accent)
+                ctx.fillStyle = colors[0];
+                ctx.beginPath();
+                ctx.moveTo(22, 0);
+                ctx.lineTo(-8, -2);
+                ctx.lineTo(-11, 5);
+                ctx.lineTo(-6, 1);
+                ctx.closePath();
+                ctx.fill();
+                ctx.stroke();
+
+                // Accent racing stripe
+                ctx.strokeStyle = colors[1];
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(14, -2);
+                ctx.lineTo(-10, -8 + bankShift * 0.25);
+                ctx.stroke();
+
+                ctx.restore();
+            }
+
+            // Master 60fps FX Canvas Render Loop
+            (function renderFx() {
+                fxCtx.clearRect(0, 0, fxW, fxH);
+                const colors = getHarmonyColors();
+                const now = performance.now();
+
+                // Update & draw Origami Paper Plane
+                if (gliderEnabled && plane.visible) {
+                    const dx = plane.tx - plane.x;
+                    const dy = plane.ty - plane.y;
+                    const dist = Math.hypot(dx, dy);
+
+                    plane.x += dx * 0.14;
+                    plane.y += dy * 0.14;
+
+                    if (dist > 1.5) {
+                        const targetAngle = Math.atan2(dy, dx);
+                        let diff = targetAngle - plane.angle;
+                        while (diff > Math.PI) diff -= Math.PI * 2;
+                        while (diff < -Math.PI) diff += Math.PI * 2;
+                        plane.angle += diff * 0.18;
+                        plane.bank += (diff - plane.bank) * 0.16;
+                    } else {
+                        plane.bank *= 0.85;
+                    }
+
+                    if (plane.roll > 0.05) {
+                        plane.roll *= 0.84;
+                    } else {
+                        plane.roll = 0;
+                    }
+
+                    // Smoothly scale in
+                    plane.scale += (1 - plane.scale) * 0.18;
+
+                    // Record flight trail
+                    if (dist > 2) {
+                        plane.trail.push({ x: plane.x, y: plane.y, life: 1 });
+                        if (plane.trail.length > 26) plane.trail.shift();
+                    }
+
+                    // Dissolve magically when cursor stops (~450ms)
+                    if (now - plane.lastMoveTime > 450) {
+                        dissolvePlane();
+                        plane.visible = false;
+                        plane.scale = 0;
+                    }
+                }
+
+                // Draw fading dashed flight trail
+                if (plane.trail.length > 1) {
+                    fxCtx.save();
+                    fxCtx.setLineDash([4, 6]);
+                    fxCtx.lineWidth = 2;
+                    for (let i = 1; i < plane.trail.length; i++) {
+                        const prev = plane.trail[i - 1];
+                        const curr = plane.trail[i];
+                        curr.life -= 0.035;
+                        fxCtx.strokeStyle = colors[0];
+                        fxCtx.globalAlpha = Math.max(0, curr.life * 0.55);
+                        fxCtx.beginPath();
+                        fxCtx.moveTo(prev.x, prev.y);
+                        fxCtx.lineTo(curr.x, curr.y);
+                        fxCtx.stroke();
+                    }
+                    fxCtx.restore();
+                    plane.trail = plane.trail.filter(pt => pt.life > 0.02);
+                }
+
+                if (gliderEnabled && plane.visible && plane.scale > 0.02) {
+                    drawOrigamiPlane(fxCtx, plane, colors);
+                }
+
+                // Update & draw sparkles, confetti, origami triangles, and rings
+                for (let i = fxParticles.length - 1; i >= 0; i--) {
+                    const p = fxParticles[i];
+                    p.life -= p.decay;
+                    if (p.life <= 0) {
+                        fxParticles.splice(i, 1);
+                        continue;
+                    }
+
+                    fxCtx.save();
+                    fxCtx.globalAlpha = Math.max(0, p.life);
+
+                    if (p.type === 'ring') {
+                        p.size += p.growth;
+                        fxCtx.strokeStyle = p.color;
+                        fxCtx.lineWidth = 2.5;
+                        fxCtx.beginPath();
+                        fxCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                        fxCtx.stroke();
+                    } else if (p.type === 'sparkle') {
+                        p.x += p.vx;
+                        p.y += p.vy;
+                        p.vx *= 0.94;
+                        p.vy *= 0.94;
+                        fxCtx.fillStyle = p.color;
+                        fxCtx.beginPath();
+                        fxCtx.arc(p.x, p.y, p.size * p.life, 0, Math.PI * 2);
+                        fxCtx.fill();
+                    } else if (p.type === 'confetti') {
+                        p.x += p.vx;
+                        p.y += p.vy;
+                        p.vy += 0.22;
+                        p.vx *= 0.985;
+                        p.rot += p.vRot;
+                        fxCtx.translate(p.x, p.y);
+                        fxCtx.rotate(p.rot);
+                        fxCtx.fillStyle = p.color;
+                        fxCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+                    } else if (p.type === 'triangle') {
+                        p.x += p.vx;
+                        p.y += p.vy;
+                        p.vy += 0.04;
+                        p.rot += p.vRot;
+                        fxCtx.translate(p.x, p.y);
+                        fxCtx.rotate(p.rot);
+                        fxCtx.fillStyle = p.color;
+                        fxCtx.strokeStyle = '#141716';
+                        fxCtx.lineWidth = 1;
+                        fxCtx.beginPath();
+                        fxCtx.moveTo(0, -p.size);
+                        fxCtx.lineTo(p.size * 0.85, p.size * 0.7);
+                        fxCtx.lineTo(-p.size * 0.85, p.size * 0.7);
+                        fxCtx.closePath();
+                        fxCtx.fill();
+                        fxCtx.stroke();
+                    }
+                    fxCtx.restore();
+                }
+
+                requestAnimationFrame(renderFx);
+            })();
+
+            // =========================================================
+            // 3. COLOR HARMONY & LIGHT/DARK SWITCHER (WITH CIRCULAR RIPPLE)
+            // =========================================================
+            function triggerRippleTransition(e, updateFn) {
+                const x = e && typeof e.clientX === 'number' ? e.clientX : window.innerWidth / 2;
+                const y = e && typeof e.clientY === 'number' ? e.clientY : window.innerHeight / 2;
+                const endRadius = Math.hypot(
+                    Math.max(x, window.innerWidth - x),
+                    Math.max(y, window.innerHeight - y)
+                );
+
+                // Expanding color-ring accent on FX canvas
+                fxParticles.push({
+                    type: 'ring',
+                    x, y,
+                    vx: 0, vy: 0,
+                    size: 10,
+                    growth: 18,
+                    color: getHarmonyColors()[0],
+                    life: 1,
+                    decay: 0.045
+                });
+
+                if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    const transition = document.startViewTransition(() => {
+                        updateFn();
+                    });
+                    transition.ready.then(() => {
+                        document.documentElement.animate(
+                            {
+                                clipPath: [
+                                    `circle(0px at ${x}px ${y}px)`,
+                                    `circle(${endRadius}px at ${x}px ${y}px)`
+                                ]
+                            },
+                            {
+                                duration: 520,
+                                easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                                pseudoElement: '::view-transition-new(root)'
+                            }
+                        );
+                    }).catch(() => {});
+                } else {
+                    updateFn();
+                }
+            }
+
+            const harmonyBtns = document.querySelectorAll('[data-set-harmony]');
+            harmonyBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const h = btn.dataset.setHarmony;
+                    triggerRippleTransition(e, () => {
+                        html.setAttribute('data-harmony', h);
+                        harmonyBtns.forEach(b => b.classList.toggle('active', b === btn));
+                        try { localStorage.setItem('gh-harmony', h); } catch (err) {}
+                    });
+                    spawnSparkles(e.clientX, e.clientY, 12);
+                    showToast('Harmony: ' + h.charAt(0).toUpperCase() + h.slice(1));
+                });
+            });
+
+            const themeBtn = document.getElementById('themeBtn');
+            const iconMoon = document.getElementById('iconMoon');
+            const iconSun = document.getElementById('iconSun');
+
+            function applyTheme(t) {
+                html.setAttribute('data-theme', t);
+                iconMoon.style.display = t === 'dark' ? 'none' : 'block';
+                iconSun.style.display = t === 'dark' ? 'block' : 'none';
+            }
+
+            try {
+                const savedTheme = localStorage.getItem('gh-theme');
+                const savedHarmony = localStorage.getItem('gh-harmony');
+                if (savedTheme) applyTheme(savedTheme);
+                if (savedHarmony) {
+                    html.setAttribute('data-harmony', savedHarmony);
+                    harmonyBtns.forEach(b => b.classList.toggle('active', b.dataset.setHarmony === savedHarmony));
+                }
+            } catch (err) {}
+
+            themeBtn.addEventListener('click', (e) => {
+                const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                triggerRippleTransition(e, () => {
+                    applyTheme(next);
+                    try { localStorage.setItem('gh-theme', next); } catch (err) {}
+                });
+                spawnSparkles(e.clientX, e.clientY, 10);
+            });
+
+            // Mobile Drawer
+            const mobileBtn = document.getElementById('mobileBtn');
+            const mobileDrawer = document.getElementById('mobileDrawer');
+            mobileBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+            document.querySelectorAll('.mobile-link').forEach(l => {
+                l.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+            });
+
+            // =========================================================
+            // 5. HERO INTERACTIONS (STATUS BADGE, HOBBY PILLS, 3D SCULPTURE, MAGNETIC)
+            // =========================================================
+            const statusBadge = document.getElementById('statusBadge');
+            statusBadge.addEventListener('click', (e) => {
+                statusBadge.classList.remove('waving');
+                void statusBadge.offsetWidth;
+                statusBadge.classList.add('waving');
+                spawnSparkles(e.clientX, e.clientY, 10);
+                showToast('Hey there! 👋 MCA @ NMAMIT Nitte — Open to Backend & Security roles!');
+            });
+
+            document.querySelectorAll('.hobby-pill').forEach(pill => {
+                pill.addEventListener('click', (e) => {
+                    spawnSparkles(e.clientX, e.clientY, 10);
+                });
+            });
+
+            // ---------------------------------------------------------
+            // LIVE FULL-STACK ARCHITECTURE & DATA-PACKET SIMULATOR
+            // Draggable nodes, curved bezier conduits, real-time packets,
+            // shockwave pulses & traffic spike simulation.
+            // ---------------------------------------------------------
+            (function initArchitectureEngine() {
+                const card = document.getElementById('archCard');
+                const aCanvas = document.getElementById('archCanvas');
+                const telemetryEl = document.getElementById('archTelemetry');
+                if (!card || !aCanvas) return;
+                const ctx = aCanvas.getContext('2d');
+                const simPills = card.querySelectorAll('.sim-pill');
+
+                let W = 420, H = 450, dpr = 1;
+
+                // 5 Real-World Resume Stack Nodes (normalized 0..1 positions)
+                const nodes = [
+                    { id: 'client', label: 'React / JSP', sub: 'Web Client',     nx: 0.22, ny: 0.26, x: 0, y: 0, r: 30, colorIdx: 0, pulse: 0, icon: '</>' },
+                    { id: 'spring', label: 'Spring Boot', sub: 'Java · Security',nx: 0.50, ny: 0.50, x: 0, y: 0, r: 36, colorIdx: 1, pulse: 0, icon: 'API' },
+                    { id: 'mysql',  label: 'MySQL / JPA', sub: 'Hibernate ORM',  nx: 0.78, ny: 0.74, x: 0, y: 0, r: 29, colorIdx: 2, pulse: 0, icon: 'SQL' },
+                    { id: 'mongo',  label: 'MongoDB',     sub: 'NoSQL Store',    nx: 0.22, ny: 0.74, x: 0, y: 0, r: 29, colorIdx: 3, pulse: 0, icon: 'DOC' },
+                    { id: 'docker', label: 'Docker / K8s',sub: 'Containers',     nx: 0.78, ny: 0.26, x: 0, y: 0, r: 30, colorIdx: 0, pulse: 0, icon: '🐳'  }
+                ];
+
+                // Directed Architecture Pipelines
+                const edges = [
+                    { from: 0, to: 1, label: 'REST / MVC', mode: 'fullstack' },
+                    { from: 1, to: 2, label: 'JPA JOIN',   mode: 'fullstack' },
+                    { from: 2, to: 1, label: '200 OK',     mode: 'fullstack' },
+                    { from: 1, to: 0, label: 'JSON',       mode: 'fullstack' },
+                    { from: 0, to: 1, label: 'JWT / RBAC', mode: 'security'  },
+                    { from: 1, to: 3, label: 'OAuth SSO',  mode: 'security'  },
+                    { from: 3, to: 1, label: 'VERIFIED',   mode: 'security'  },
+                    { from: 1, to: 4, label: 'DEPLOY',     mode: 'cloud'     },
+                    { from: 4, to: 1, label: 'POD READY',  mode: 'cloud'     },
+                    { from: 4, to: 2, label: 'REPLICA',    mode: 'cloud'     }
+                ];
+
+                const packets = [];
+                const rings = [];
+                let activeMode = 'fullstack';
+                let draggedNode = null;
+                let hoveredNode = null;
+                let tiltX = 0, tiltY = 0;
+                let reqCounter = 128;
+
+                function positionNodes() {
+                    const isCompact = W < 400;
+                    const padX = isCompact ? 38 : 56;
+                    const padY = isCompact ? 74 : 82;
+                    const scale = isCompact ? 0.78 : 1;
+                    nodes.forEach(n => {
+                        n.baseR = n.baseR || n.r;
+                        n.r = Math.round(n.baseR * scale);
+                        n.x = padX + n.nx * (W - padX * 2);
+                        n.y = padY + n.ny * (H - padY * 2);
+                    });
+                }
+
+                function resizeArch() {
+                    const rect = card.getBoundingClientRect();
+                    W = Math.max(240, rect.width);
+                    H = Math.max(280, rect.height);
+                    dpr = Math.min(window.devicePixelRatio || 1, 2);
+                    aCanvas.width = Math.floor(W * dpr);
+                    aCanvas.height = Math.floor(H * dpr);
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                    positionNodes();
+                }
+                resizeArch();
+                window.addEventListener('resize', resizeArch);
+
+                // Compute curved quadratic control point for an edge
+                function getControlPoint(a, b) {
+                    const mx = (a.x + b.x) * 0.5;
+                    const my = (a.y + b.y) * 0.5;
+                    const dx = b.x - a.x;
+                    const dy = b.y - a.y;
+                    return { cx: mx - dy * 0.14, cy: my + dx * 0.14 };
+                }
+
+                function quadPoint(a, cp, b, t) {
+                    const inv = 1 - t;
+                    return {
+                        x: inv * inv * a.x + 2 * inv * t * cp.cx + t * t * b.x,
+                        y: inv * inv * a.y + 2 * inv * t * cp.cy + t * t * b.y
+                    };
+                }
+
+                function spawnPacket(edgeIdx, speedMult = 1) {
+                    const e = edges[edgeIdx];
+                    if (!e) return;
+                    packets.push({
+                        edgeIdx,
+                        t: 0,
+                        speed: (0.011 + Math.random() * 0.008) * speedMult,
+                        colorIdx: nodes[e.from].colorIdx,
+                        label: e.label,
+                        trail: []
+                    });
+                    nodes[e.from].pulse = Math.min(1, nodes[e.from].pulse + 0.55);
+                }
+
+                function burstFromNode(nodeIdx, count = 6) {
+                    const colors = getHarmonyColors();
+                    const n = nodes[nodeIdx];
+                    n.pulse = 1;
+                    rings.push({ x: n.x, y: n.y, r: n.r, maxR: n.r + 58, alpha: 0.9, color: colors[n.colorIdx] });
+                    const connected = edges
+                        .map((e, idx) => ({ e, idx }))
+                        .filter(item => item.e.from === nodeIdx || item.e.to === nodeIdx);
+                    for (let i = 0; i < count; i++) {
+                        if (connected.length) {
+                            const pick = connected[i % connected.length];
+                            setTimeout(() => spawnPacket(pick.idx, 1.35), i * 55);
+                        }
+                    }
+                    reqCounter += count * 4;
+                }
+
+                function triggerMode(mode) {
+                    activeMode = mode;
+                    simPills.forEach(p => p.classList.toggle('active', p.dataset.sim === mode));
+
+                    if (mode === 'spike') {
+                        // Fire a massive cascading burst across all pipelines
+                        for (let i = 0; i < edges.length; i++) {
+                            setTimeout(() => {
+                                spawnPacket(i, 1.55);
+                                spawnPacket(i, 1.2);
+                            }, i * 45);
+                        }
+                        burstFromNode(1, 8);
+                        if (telemetryEl) telemetryEl.textContent = 'SPIKE · 1,420 RPS · 99.99% UP';
+                        setTimeout(() => {
+                            if (activeMode === 'spike') {
+                                activeMode = 'fullstack';
+                                simPills.forEach(p => p.classList.toggle('active', p.dataset.sim === 'fullstack'));
+                            }
+                        }, 2400);
+                    } else {
+                        edges.forEach((e, idx) => {
+                            if (e.mode === mode) spawnPacket(idx, 1.25);
+                        });
+                    }
+                }
+
+                simPills.forEach(pill => {
+                    pill.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        triggerMode(pill.dataset.sim);
+                    });
+                });
+
+                // Ambient packet scheduler
+                setInterval(() => {
+                    if (document.hidden) return;
+                    const pool = edges
+                        .map((e, idx) => ({ e, idx }))
+                        .filter(item => activeMode === 'spike' || item.e.mode === activeMode || Math.random() < 0.25);
+                    if (pool.length) {
+                        const pick = pool[Math.floor(Math.random() * pool.length)];
+                        spawnPacket(pick.idx, activeMode === 'spike' ? 1.5 : 1);
+                        reqCounter += 1;
+                        if (telemetryEl && activeMode !== 'spike') {
+                            const latency = 9 + (reqCounter % 7);
+                            const modeLabel = activeMode === 'security' ? 'JWT / OAUTH' : activeMode === 'cloud' ? 'DOCKER K8S' : 'SPRING MVC';
+                            telemetryEl.textContent = `${modeLabel} · ${latency}ms · 200 OK`;
+                        }
+                    }
+                }, 460);
+
+                // Pointer Interactions: Drag nodes, Hover glow, Click to burst
+                function getLocalPos(e) {
+                    const rect = aCanvas.getBoundingClientRect();
+                    return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+                }
+
+                function findNodeAt(x, y) {
+                    for (let i = nodes.length - 1; i >= 0; i--) {
+                        const n = nodes[i];
+                        if (Math.hypot(x - n.x, y - n.y) <= n.r + 12) return i;
+                    }
+                    return -1;
+                }
+
+                let dragMoved = false;
+                aCanvas.addEventListener('pointerdown', (e) => {
+                    const pos = getLocalPos(e);
+                    const idx = findNodeAt(pos.x, pos.y);
+                    dragMoved = false;
+                    if (idx !== -1) {
+                        draggedNode = idx;
+                        if (e.pointerType !== 'touch') {
+                            aCanvas.setPointerCapture(e.pointerId);
+                        }
+                    } else {
+                        // Clicking empty canvas triggers a Spring Boot central burst
+                        burstFromNode(1, 6);
+                    }
+                });
+
+                aCanvas.addEventListener('pointermove', (e) => {
+                    const pos = getLocalPos(e);
+                    tiltX = ((pos.x / W) - 0.5) * 10;
+                    tiltY = ((pos.y / H) - 0.5) * 10;
+
+                    if (draggedNode !== null) {
+                        dragMoved = true;
+                        const n = nodes[draggedNode];
+                        const padX = 48, padY = 66;
+                        n.x = Math.max(padX, Math.min(W - padX, pos.x));
+                        n.y = Math.max(padY, Math.min(H - padY, pos.y));
+                        n.nx = (n.x - 56) / Math.max(1, W - 112);
+                        n.ny = (n.y - 82) / Math.max(1, H - 164);
+                    } else {
+                        const idx = findNodeAt(pos.x, pos.y);
+                        hoveredNode = idx !== -1 ? idx : null;
+                        aCanvas.style.cursor = hoveredNode !== null ? 'pointer' : 'grab';
+                    }
+                });
+
+                aCanvas.addEventListener('pointerup', () => {
+                    if (draggedNode !== null && !dragMoved) {
+                        burstFromNode(draggedNode, 7);
+                    }
+                    draggedNode = null;
+                });
+
+                aCanvas.addEventListener('pointerleave', () => {
+                    hoveredNode = null;
+                    tiltX = 0;
+                    tiltY = 0;
+                });
+
+                // 60fps High-DPI Render Loop
+                let dashOffset = 0;
+                (function renderArch() {
+                    ctx.clearRect(0, 0, W, H);
+                    const colors = getHarmonyColors();
+                    dashOffset -= 0.45;
+
+                    // Subtle Engineering Blueprint Grid
+                    ctx.save();
+                    ctx.strokeStyle = 'rgba(255, 255, 255, 0.045)';
+                    ctx.lineWidth = 1;
+                    const grid = 32;
+                    const ox = (tiltX * 0.6) % grid;
+                    const oy = (tiltY * 0.6) % grid;
+                    for (let x = ox; x < W; x += grid) {
+                        ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+                    }
+                    for (let y = oy; y < H; y += grid) {
+                        ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+                    }
+                    ctx.restore();
+
+                    // Draw Curved Bezier Pipelines
+                    edges.forEach((e) => {
+                        const a = nodes[e.from];
+                        const b = nodes[e.to];
+                        const cp = getControlPoint(a, b);
+                        const isHighlighted = hoveredNode === e.from || hoveredNode === e.to || e.mode === activeMode || activeMode === 'spike';
+
+                        ctx.save();
+                        ctx.strokeStyle = isHighlighted ? colors[a.colorIdx] : 'rgba(255, 255, 255, 0.14)';
+                        ctx.globalAlpha = isHighlighted ? 0.45 : 0.25;
+                        ctx.lineWidth = isHighlighted ? 2 : 1.25;
+                        ctx.setLineDash([5, 7]);
+                        ctx.lineDashOffset = dashOffset;
+                        ctx.beginPath();
+                        ctx.moveTo(a.x, a.y);
+                        ctx.quadraticCurveTo(cp.cx, cp.cy, b.x, b.y);
+                        ctx.stroke();
+                        ctx.restore();
+                    });
+
+                    // Draw Shockwave Arrival Rings
+                    for (let i = rings.length - 1; i >= 0; i--) {
+                        const r = rings[i];
+                        r.r += 2.2;
+                        r.alpha *= 0.92;
+                        if (r.alpha < 0.03) { rings.splice(i, 1); continue; }
+                        ctx.save();
+                        ctx.strokeStyle = r.color;
+                        ctx.globalAlpha = r.alpha;
+                        ctx.lineWidth = 2;
+                        ctx.beginPath();
+                        ctx.arc(r.x, r.y, r.r, 0, Math.PI * 2);
+                        ctx.stroke();
+                        ctx.restore();
+                    }
+
+                    // Update & Draw Flying Data Packets with Comet Trails
+                    for (let i = packets.length - 1; i >= 0; i--) {
+                        const p = packets[i];
+                        const e = edges[p.edgeIdx];
+                        const a = nodes[e.from];
+                        const b = nodes[e.to];
+                        const cp = getControlPoint(a, b);
+
+                        p.t += p.speed;
+                        if (p.t >= 1) {
+                            b.pulse = 1;
+                            rings.push({ x: b.x, y: b.y, r: b.r, maxR: b.r + 32, alpha: 0.65, color: colors[p.colorIdx] });
+                            packets.splice(i, 1);
+                            continue;
+                        }
+
+                        const pos = quadPoint(a, cp, b, p.t);
+                        p.trail.push(pos);
+                        if (p.trail.length > 10) p.trail.shift();
+
+                        const pColor = colors[p.colorIdx];
+
+                        // Comet trail
+                        for (let k = 1; k < p.trail.length; k++) {
+                            ctx.save();
+                            ctx.strokeStyle = pColor;
+                            ctx.globalAlpha = (k / p.trail.length) * 0.75;
+                            ctx.lineWidth = (k / p.trail.length) * 3.5;
+                            ctx.beginPath();
+                            ctx.moveTo(p.trail[k - 1].x, p.trail[k - 1].y);
+                            ctx.lineTo(p.trail[k].x, p.trail[k].y);
+                            ctx.stroke();
+                            ctx.restore();
+                        }
+
+                        // Glowing packet core
+                        ctx.save();
+                        ctx.shadowColor = pColor;
+                        ctx.shadowBlur = 12;
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.beginPath();
+                        ctx.arc(pos.x, pos.y, 4, 0, Math.PI * 2);
+                        ctx.fill();
+
+                        // Crisp telemetry micro-tag on select packets
+                        if (p.t > 0.25 && p.t < 0.75) {
+                            ctx.shadowBlur = 0;
+                            ctx.font = '600 9px "JetBrains Mono", monospace';
+                            ctx.fillStyle = 'rgba(244, 250, 247, 0.88)';
+                            ctx.textAlign = 'center';
+                            ctx.fillText(p.label, pos.x, pos.y - 10);
+                        }
+                        ctx.restore();
+                    }
+
+                    // Draw Architecture Nodes
+                    nodes.forEach((n, idx) => {
+                        n.pulse *= 0.92;
+                        const col = colors[n.colorIdx];
+                        const isHov = hoveredNode === idx || draggedNode === idx;
+                        const radius = n.r + (isHov ? 4 : 0) + n.pulse * 3;
+
+                        ctx.save();
+                        // Outer glow halo
+                        const grad = ctx.createRadialGradient(n.x, n.y, radius * 0.3, n.x, n.y, radius * 1.9);
+                        grad.addColorStop(0, col);
+                        grad.addColorStop(1, 'rgba(0,0,0,0)');
+                        ctx.globalAlpha = 0.22 + n.pulse * 0.35 + (isHov ? 0.2 : 0);
+                        ctx.fillStyle = grad;
+                        ctx.beginPath();
+                        ctx.arc(n.x, n.y, radius * 1.9, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.restore();
+
+                        // Node dark glass disc
+                        ctx.save();
+                        ctx.fillStyle = '#0F1916';
+                        ctx.strokeStyle = col;
+                        ctx.lineWidth = isHov ? 3 : 2;
+                        ctx.beginPath();
+                        ctx.arc(n.x, n.y, radius, 0, Math.PI * 2);
+                        ctx.fill();
+                        ctx.stroke();
+
+                        // Center icon/monogram
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.font = '700 12px "JetBrains Mono", monospace';
+                        ctx.textAlign = 'center';
+                        ctx.textBaseline = 'middle';
+                        ctx.fillText(n.icon, n.x, n.y);
+
+                        // Node title & subtitle pill below
+                        ctx.font = '700 11px "Plus Jakarta Sans", sans-serif';
+                        ctx.fillStyle = '#F4FAF7';
+                        ctx.fillText(n.label, n.x, n.y + radius + 14);
+
+                        ctx.font = '500 9px "JetBrains Mono", monospace';
+                        ctx.fillStyle = 'rgba(205, 228, 218, 0.72)';
+                        ctx.fillText(n.sub, n.x, n.y + radius + 27);
+                        ctx.restore();
+                    });
+
+                    requestAnimationFrame(renderArch);
+                })();
+            })();
+
+            // Magnetic Spring Buttons
+            if (isFinePointer) {
+                document.querySelectorAll('.magnetic').forEach(btn => {
+                    btn.addEventListener('mousemove', (e) => {
+                        const rect = btn.getBoundingClientRect();
+                        const dx = (e.clientX - rect.left - rect.width / 2) * 0.22;
+                        const dy = (e.clientY - rect.top - rect.height / 2) * 0.22;
+                        btn.style.transform = `translate(${dx}px, ${dy}px)`;
+                    });
+                    btn.addEventListener('mouseleave', () => {
+                        btn.style.transform = 'translate(0, 0)';
+                    });
+                });
+            }
+
+            // 3D Tilt on Bento Project Cards
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = (e.clientX - rect.left) / rect.width - 0.5;
+                    const y = (e.clientY - rect.top) / rect.height - 0.5;
+                    card.style.transform = `perspective(900px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-5px)`;
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg) translateY(0px)';
+                });
+            });
+
+            // =========================================================
+            // 6. CREDENTIALS & BEYOND INTERACTIVE CARDS
+            // =========================================================
+            const securityCard = document.getElementById('securityCard');
+            const securityCaption = document.getElementById('securityCaption');
+            const securityHighlights = [
+                'Elevate Labs (MSME, 4 Weeks): Applied ethical hacking & penetration testing with Nmap, Wireshark, and Burp Suite.',
+                'Internzlearn (12 Weeks): Conducted vulnerability assessments, port exploitation & network posture scanning.',
+                '16 weeks of ethical hacking, network scanning, and vulnerability testing with Nmap, Wireshark & Burp Suite. Click to cycle highlights!'
+            ];
+            let secIdx = 0;
+
+            let audioCtx = null;
+            function playTonePing(fStart, fEnd) {
+                try {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    if (!AudioContext) return;
+                    if (!audioCtx) audioCtx = new AudioContext();
+                    if (audioCtx.state === 'suspended') audioCtx.resume();
+                    const now = audioCtx.currentTime;
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(fStart, now);
+                    osc.frequency.exponentialRampToValueAtTime(fEnd, now + 0.14);
+                    gain.gain.setValueAtTime(0.18, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.16);
+                } catch (err) {}
+            }
+
+            if (securityCard) {
+                securityCard.addEventListener('click', (e) => {
+                    securityCard.classList.remove('flashing');
+                    void securityCard.offsetWidth;
+                    securityCard.classList.add('flashing');
+                    playTonePing(720, 320);
+                    securityCaption.textContent = securityHighlights[secIdx];
+                    secIdx = (secIdx + 1) % securityHighlights.length;
+                    spawnSparkles(e.clientX, e.clientY, 8);
+                    showToast('🛡️ Security Scan Complete — 0 Critical Vulnerabilities!');
+                });
+            }
+
+            const certCard = document.getElementById('certCard');
+            if (certCard) {
+                certCard.addEventListener('click', (e) => {
+                    certCard.classList.remove('beating');
+                    void certCard.offsetWidth;
+                    certCard.classList.add('beating');
+                    playTonePing(520, 880);
+                    spawnSparkles(e.clientX, e.clientY, 10);
+                    showToast('🏅 Verified: Google CyberSecurity & EC-Council SQLi!');
+                });
+            }
+
+            // Throwball Match Points Counter
+            const sportsCard = document.getElementById('sportsCard');
+            const repCountEl = document.getElementById('repCount');
+            let points = 21;
+            if (sportsCard) {
+                sportsCard.addEventListener('click', (e) => {
+                    points += 1;
+                    repCountEl.textContent = points;
+                    sportsCard.classList.remove('pumping');
+                    void sportsCard.offsetWidth;
+                    sportsCard.classList.add('pumping');
+                    if (points % 5 === 0) {
+                        launchConfetti(e.clientX, e.clientY);
+                        showToast(`🏐 Set Point! ${points} Match Points!`);
+                    } else {
+                        spawnSparkles(e.clientX, e.clientY, 8);
+                    }
+                });
+            }
+
+            // =========================================================
+            // 7. PROJECT CASE STUDY MODAL
+            // =========================================================
+            const projects = {
+                portfolyx: {
+                    badge: 'Jun 2026 – Aug 2026 · Full-Stack Platform',
+                    title: 'Portfolyx — Student Portfolio & Management Platform',
+                    summary: 'A multi-role web platform built with Spring Boot and Hibernate to manage student portfolios and track project milestones.',
+                    highlights: [
+                        'Built a multi-role web platform using Spring Boot and Hibernate to manage student portfolios and track project milestones.',
+                        'Implemented strict role-based authentication and authorization using Spring Security (RBAC).',
+                        'Designed a clean, responsive user interface with React integrated with JSP and MySQL.'
+                    ],
+                    tags: ['Java', 'Spring Boot', 'Spring Security', 'Hibernate', 'MySQL', 'JSP', 'React']
+                },
+                mushroombuy: {
+                    badge: 'Mar 2026 – May 2026 · E-Commerce Backend',
+                    title: 'Mushroom Buy — E-Commerce Web Application',
+                    summary: 'A modular e-commerce backend built in Spring Boot (MVC) supporting a dynamic catalog of 500+ products.',
+                    highlights: [
+                        'Developed a modular e-commerce backend in Spring Boot (MVC) supporting a dynamic catalog of 500+ products.',
+                        'Integrated Google OAuth for secure single sign-on (SSO) alongside third-party payment gateways.',
+                        'Optimized MySQL REST API endpoints for fast catalog filtering and checkout performance.'
+                    ],
+                    tags: ['Java', 'Spring Boot', 'Spring Security', 'Google OAuth', 'MySQL', 'REST APIs']
+                },
+                socialconnect: {
+                    badge: 'Sep 2025 – Jan 2026 · Distributed Social API',
+                    title: 'SocialConnectApp — Social Networking Platform',
+                    summary: 'A scalable social networking API engineered with Spring Boot and MongoDB to handle concurrent user requests.',
+                    highlights: [
+                        'Engineered a scalable social networking API with Spring Boot and MongoDB to handle concurrent user requests.',
+                        'Secured REST endpoints with stateless JWT session management via Spring Security.',
+                        'Containerized the entire application with Docker for consistent deployment and scaling.'
+                    ],
+                    tags: ['Java', 'Spring Boot', 'Spring Security', 'JWT', 'MongoDB', 'REST APIs', 'Docker']
+                },
+                cybersec: {
+                    badge: '16 Weeks Combined · CyberSecurity Internships',
+                    title: 'CyberSecurity Intern — Elevate Labs (MSME) & Internzlearn',
+                    summary: 'Hands-on penetration testing, network scanning, and vulnerability assessment experience across two CyberSecurity internships.',
+                    highlights: [
+                        'Elevate Labs (MSME, 4 Weeks): Applied ethical hacking and penetration testing techniques to identify and analyze network vulnerabilities.',
+                        'Used Nmap, Wireshark, and Burp Suite to scan networks, inspect traffic, and test for security weaknesses.',
+                        'Internzlearn (12 Weeks): Conducted vulnerability assessments, port exploitation, and network scanning to evaluate overall security posture.'
+                    ],
+                    tags: ['Ethical Hacking', 'Nmap', 'Wireshark', 'Burp Suite', 'Vulnerability Assessment']
+                }
+            };
+
+            const modal = document.getElementById('projectModal');
+            const modalClose = document.getElementById('modalClose');
+
+            function openModal(key) {
+                const p = projects[key];
+                if (!p) return;
+                document.getElementById('mBadge').textContent = p.badge;
+                document.getElementById('mTitle').textContent = p.title;
+                document.getElementById('mSummary').textContent = p.summary;
+                document.getElementById('mHighlights').innerHTML = p.highlights.map(h => `<li>${h}</li>`).join('');
+                document.getElementById('mTags').innerHTML = p.tags.map(t => `<span class="tag-chip">${t}</span>`).join('');
+                modal.classList.add('open');
+                modal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                modal.classList.remove('open');
+                modal.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.addEventListener('click', () => openModal(card.dataset.project));
+                card.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        openModal(card.dataset.project);
+                    }
+                });
+            });
+
+            modalClose.addEventListener('click', closeModal);
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+            // =========================================================
+            // 8. COPY EMAIL & CONTACT FORM (WITH CONFETTI)
+            // =========================================================
+            const emailText = document.getElementById('emailAddress').textContent;
+            function copyEmail(trigger) {
+                const ta = document.createElement('textarea');
+                ta.value = emailText;
+                ta.style.position = 'fixed';
+                ta.style.opacity = '0';
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); } catch (err) {}
+                document.body.removeChild(ta);
+
+                const rect = trigger.getBoundingClientRect();
+                launchConfetti(rect.left + rect.width / 2, rect.top);
+                showToast('Copied ' + emailText + '!');
+            }
+
+            document.getElementById('copyBtn').addEventListener('click', function () { copyEmail(this); });
+            document.getElementById('heroCopyBtn').addEventListener('click', function () { copyEmail(this); });
+
+            const contactForm = document.getElementById('contactForm');
+            const submitBtn = document.getElementById('submitBtn');
+
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('nameInput').value.trim();
+                const email = document.getElementById('emailInput').value.trim();
+                const msg = document.getElementById('msgInput').value.trim();
+
+                if (!name || !email || !msg || !email.includes('@')) {
+                    showToast('Please enter a valid name, email, and message.');
+                    return;
+                }
+
+                submitBtn.textContent = 'Sending...';
+                submitBtn.disabled = true;
+
+                setTimeout(() => {
+                    const rect = submitBtn.getBoundingClientRect();
+                    launchConfetti(rect.left + rect.width / 2, rect.top);
+                    contactForm.reset();
+                    submitBtn.textContent = 'Send Message';
+                    submitBtn.disabled = false;
+                    showToast('Message sent! Thanks for reaching out.');
+                }, 420);
+            });
+        })();
+    </script>
 </body>
 </html>
-
